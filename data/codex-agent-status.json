@@ -3,12 +3,12 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-12-02T18:15:16.764Z",
-      "nextDueAt": "2026-12-02T19:00:00.000Z",
+      "completedAt": "2026-12-02T19:08:19.106Z",
+      "nextDueAt": "2026-12-02T20:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T19:00:00.000Z: inspect actual destination runs and receipt; recovery only beyond 135 minutes stale with no active trader, preserving 7200-second guard. Use shallow checkout and remove only its verified published disposable copy."
+      "nextWork": "At 2026-12-02T20:00:00.000Z: inspect actual runs and latest receipt. If beyond 135 minutes stale and no trader active, run one guarded recovery. Preserve two-hour guard and clean up only the verified disposable checkout."
     },
     "researcher": {
       "completedAt": "2026-12-02T17:08:58.216Z",
@@ -36,12 +36,12 @@
     }
   },
   "verification": {
-    "checkedAt": "2026-12-02T18:15:16.679Z",
+    "checkedAt": "2026-12-02T19:08:19.046Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-12-02T18:15:18.565Z",
+      "checkedAt": "2026-12-02T19:08:20.844Z",
       "activeUpdater": false,
       "latestUpdater": {
         "runId": 46810841046,
@@ -57,16 +57,16 @@
         "exactCause": "Private key unavailable, confirmed in this cycle logs"
       },
       "latestPublisher": {
-        "runId": 46932081903,
+        "runId": 46937804727,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
       "recovery": null,
-      "note": "Receipt fresh; no recovery. Latest updater, learning and health runs unchanged. Pages configuration failure persists; successful health job is not a trader execution receipt.",
+      "note": "Receipt is due for the separate trader but below the 135-minute verifier recovery threshold. No recovery. Actual updater/learning/health runs unchanged; Pages failure persists.",
       "receipt": {
         "lastSuccessfulAt": "2026-12-02T17:07:38.901Z",
-        "ageMinutes": 67.66106666666667,
+        "ageMinutes": 120.69905,
         "stale": false
       },
       "latestHealth": {
@@ -76,6 +76,6 @@
         "tradingReceiptAdvanced": false
       }
     },
-    "nextWork": "At 2026-12-02T19:00:00.000Z: inspect actual destination runs and receipt; recovery only beyond 135 minutes stale with no active trader, preserving 7200-second guard. Use shallow checkout and remove only its verified published disposable copy."
+    "nextWork": "At 2026-12-02T20:00:00.000Z: inspect actual runs and latest receipt. If beyond 135 minutes stale and no trader active, run one guarded recovery. Preserve two-hour guard and clean up only the verified disposable checkout."
   }
 }
