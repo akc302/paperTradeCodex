@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-02T11:11:40.520Z",
+  "updatedAt": "2026-12-02T13:21:08.723Z",
   "repository": "akc302/paperTradeCodex",
   "intervalMinutes": 120,
-  "triggerEvent": "codex-recovery",
+  "triggerEvent": "codex",
   "scheduleEventCount": 0,
   "tradingCadenceVerified": false,
   "fiveMinuteCadenceVerified": false,
   "recentRuns": [
+    {
+      "createdAt": "2026-12-02T13:20:49.372Z",
+      "event": "codex",
+      "status": "completed",
+      "conclusion": "success"
+    },
     {
       "createdAt": "2026-12-02T11:11:22.070Z",
       "event": "codex-recovery",
@@ -34,12 +40,6 @@
     {
       "createdAt": "2026-11-28T01:12:39.404Z",
       "event": "codex-recovery",
-      "status": "completed",
-      "conclusion": "success"
-    },
-    {
-      "createdAt": "2026-11-27T19:18:23.845Z",
-      "event": "codex",
       "status": "completed",
       "conclusion": "success"
     }
