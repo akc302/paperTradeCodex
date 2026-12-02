@@ -2,7 +2,7 @@
   "version": 1,
   "repository": "akc302/paperTradeCodex",
   "intervalSeconds": 7200,
-  "lastSuccessfulAt": "2026-12-02T13:20:49.372Z",
+  "lastSuccessfulAt": "2026-12-02T17:07:38.901Z",
   "checks": [
     {
       "at": "2026-11-23T23:12:27.533Z",
@@ -67,6 +67,10 @@
     {
       "at": "2026-12-02T13:20:49.372Z",
       "event": "codex"
+    },
+    {
+      "at": "2026-12-02T17:07:38.901Z",
+      "event": "codex-recovery"
     }
   ],
   "note": "Successful paper checks only; a check may legitimately place no order."

@@ -706,6 +706,36 @@
       "adoptionEvidence": [],
       "nextIdea": "Assess the next new entry-frozen outcomes by net expectancy, wins/losses, time/stop exits and no-rebate stress. Restore sampling coverage before stronger strategy claims.",
       "historyScope": "24 public series refreshed; completed hourly bars through 2026-12-02 11:00 UTC. Hourly lab uses the latest stored trader market snapshot."
+    },
+    {
+      "at": "2026-12-02T17:09:24.288Z",
+      "scope": "public-demo-only",
+      "tradesReviewed": 5,
+      "losses": 5,
+      "performance": {
+        "closed": 5,
+        "wins": 0,
+        "losses": 5,
+        "netAfterCosts": -456.8981876110104,
+        "meanWin": null,
+        "meanLoss": -91.37963752220209,
+        "expectancy": -91.37963752220209
+      },
+      "findings": [
+        "Costs were $141.88 (31% of the net loss); each trade needs ~0.70% to break even.",
+        "Before costs, entries still lost $315.02: entry timing had no edge.",
+        "4/5 trades ended on the time exit before target or stop.",
+        "Target touched on 0/5 trades; average best move after entry 0.87% vs average target 5.14%.",
+        "Outcome model collecting-data: 5/100 entry-frozen closes; trend not-validated.",
+        "No new adoption this cycle; retain rules for forward observation.",
+        "226.8 minutes between latest successful checks; earlier observation gaps remain. No missing fills or labels reconstructed.",
+        "Overlapping research windows and saved fee assumptions limit confidence. Daily review was retained and no challenger promotion occurred."
+      ],
+      "changes": [],
+      "adopted": [],
+      "adoptionEvidence": [],
+      "nextIdea": "Gather new entry-frozen forward outcomes and evaluate net expectancy, exits, drawdown and no-rebate stress; prioritize complete observations and retain validation guards.",
+      "historyScope": "24 public history series refreshed; completed hourly bars through 2026-12-02 16:00 UTC."
     }
   ]
 }

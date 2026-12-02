@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-02T07:14:57.618Z",
+  "at": "2026-12-02T17:09:24.288Z",
   "goal": 85000,
   "start": 30000,
-  "equity": 29533.531794594775,
-  "remaining": 55466.468205405225,
-  "progressPct": -0.8481240098276811,
+  "equity": 29385.656862495,
+  "remaining": 55614.343137505,
+  "progressPct": -1.1169875227363613,
   "onTrack": false,
   "verdict": "needs-attention",
   "issues": [
@@ -27,7 +27,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "11.1 days"
+        "value": "11.5 days"
       },
       {
         "id": "sample",
@@ -57,7 +57,7 @@
         "id": "drawdown",
         "label": "Max drawdown 10% or less over 28 days",
         "pass": true,
-        "value": "1.8%"
+        "value": "2.0%"
       },
       {
         "id": "validated",
@@ -89,7 +89,7 @@
   "nextStep": "Review flagged evidence and operational gaps. No automatic risk changes.",
   "scope": "paperTradeCodex only; two-hour execution; no real orders",
   "independentReview": {
-    "at": "2026-12-02T07:14:57.618Z",
+    "at": "2026-12-02T17:09:24.288Z",
     "scope": "public-demo-only",
     "ledgerChecks": [
       {
@@ -119,13 +119,13 @@
       {
         "id": "hourly-legacy",
         "ok": true,
-        "cashDifference": 1.2732925824820995e-11,
+        "cashDifference": 1.0913936421275139e-11,
         "problems": []
       },
       {
         "id": "lab-hourly",
         "ok": true,
-        "cashDifference": 3.637978807091713e-12,
+        "cashDifference": 5.4569682106375694e-12,
         "problems": []
       },
       {
@@ -148,28 +148,33 @@
       }
     ],
     "adoptionGuardsChecked": true,
+    "dailyReviewRepeated": false,
+    "promotionChanged": false,
+    "executionGapMinutes": 226.82548333333332,
     "feeAssumption": {
       "liquidity": "taker",
       "rate": 0.003,
       "gross": 0.003,
       "tier": "Advanced 2",
       "observedAt": "2026-11-21T16:30:00Z",
-      "checkedAt": 1796195697.618,
+      "checkedAt": 1796231364.288,
       "source": "Coinbase MCP saved snapshot",
       "liveTierChecked": false,
-      "snapshotAgeSeconds": 917097.6180000305,
+      "snapshotAgeSeconds": 952764.2880001068,
       "stale": true,
       "rebatePending": 0,
       "rebateCredited": 0.00075,
       "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
     },
-    "privacy": "Private review uses only private state; encrypted envelope retained. No source imports or real orders.",
-    "claims": "Recent Codex checks do not prove GitHub timer reliability. Relative improvements can remain losing. Missing observations prevent attributing all inactivity to rules.",
     "blockers": [
-      "Latest updater 46810841046 failed; missing PAPER_STATE_KEY confirmed in its logs during prior cycle. No newer updater observed.",
-      "Publisher 46822903893 failed at actions/configure-pages@v5. Existing destination secret/Pages permission limitations persist.",
-      "Learning 46811685571 failed; no newer successful observation evidence."
+      "Latest scheduled updater 46810841046 failed; missing PAPER_STATE_KEY confirmed earlier from logs.",
+      "Latest learning 46922650373 failed; its logs confirm private key unavailable this cycle.",
+      "Latest publisher 46890651794 failed actions/configure-pages@v5. Destination secret/Pages settings permissions remain unresolved.",
+      "Health run 46899650034 succeeded but did not advance the trading receipt; no scheduled trader success is established.",
+      "Execution gaps and limited disk capacity remain operational constraints; shallow disposable checkouts reduce further disk growth."
     ],
-    "nextWork": "Reassess coverage and forward outcomes at the next due review; verify costs, claims, privacy and unresolved settings limitations without changing caps."
+    "nextWork": "Reconcile new observed outcomes, check execution coverage and available disk, and track destination secret/Pages permission blockers. Do not treat missing checks as strategy evidence.",
+    "privacy": "Private review inputs and results stay in the encrypted state. Key remains process-local; no source imports or real orders.",
+    "claims": "No proven profitable edge or dependable timer. Saved fee tier is not live verification; relative improvements may lose money."
   }
 }

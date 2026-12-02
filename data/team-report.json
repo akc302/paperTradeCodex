@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T11:11:48.455Z",
+  "generatedAt": "2026-12-02T17:09:24.288Z",
   "goal": 85000,
-  "equity": 29497.502507169105,
+  "equity": 29385.656862495,
   "startingEquity": 30000,
-  "progressToGoal": -0.009136318051470815,
-  "returnPct": -0.016749916427696493,
-  "drawdown": 0.01909355408241922,
-  "openPositions": 1,
+  "progressToGoal": -0.011169875227363612,
+  "returnPct": -0.020478104583499954,
+  "drawdown": 0.022812855870154358,
+  "openPositions": 3,
   "last24h": {
     "closedTrades": 0,
     "wins": 0,
@@ -70,50 +70,22 @@
   "agents": {
     "trader": {
       "role": "Codex paper trader every 2 hours",
-      "lastRunMinutesAgo": 0,
+      "lastRunMinutesAgo": 2,
       "healthy": true
     },
     "researcher": {
       "role": "Codex every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 4,
+      "lastRunHoursAgo": 0,
       "healthy": true,
-      "sweep": {
-        "at": "2026-11-23T17:17:43.630Z",
-        "source": "data/history 1h (1 year)",
-        "days": 364.8,
-        "rulesTested": 38,
-        "passingAllWindows": 0,
-        "regime": {
-          "coinsInUptrend": [],
-          "share": 0,
-          "state": "down",
-          "btc7dPct": -6.36,
-          "btc30dPct": -24.56
-        },
-        "best": {
-          "config": {
-            "strategy": "dip-6h",
-            "dipRsi": 30,
-            "stopAtrMultiplier": 2,
-            "rewardRisk": 2,
-            "maxHoldHours": 48
-          },
-          "unseen": {
-            "trades": 15,
-            "winRate": 0.6666666666666666,
-            "net": 466.2,
-            "profitFactor": 1.83
-          }
-        }
-      },
+      "sweep": null,
       "latestNote": {
-        "at": "2026-12-02T07:14:57.618Z",
+        "at": "2026-12-02T17:09:24.288Z",
         "tradesReviewed": 5,
         "losses": 5,
         "findings": 8,
         "changes": 0,
         "adopted": [],
-        "nextIdea": "Evaluate new entry-frozen forward outcomes, net expectancy, target/time exits, drawdown and no-rebate stress. Retain risk and promotion guards; prioritize reliable observation coverage."
+        "nextIdea": "Gather new entry-frozen forward outcomes and evaluate net expectancy, exits, drawdown and no-rebate stress; prioritize complete observations and retain validation guards."
       }
     },
     "verifier": {
@@ -141,7 +113,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "11.3 days"
+        "value": "11.5 days"
       },
       {
         "id": "sample",
@@ -171,7 +143,7 @@
         "id": "drawdown",
         "label": "Max drawdown 10% or less over 28 days",
         "pass": true,
-        "value": "1.9%"
+        "value": "2.0%"
       },
       {
         "id": "validated",
@@ -196,23 +168,23 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 29497.502507169105,
+    "equity": 29385.656862495,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 11.466533043980599,
-    "dailyGrowth": -0.0014720532139460563,
+    "spanDays": 11.71486444444568,
+    "dailyGrowth": -0.0017646322053097574,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: aggressive",
-      "equity": 29497.502507169105,
+      "equity": 29385.656862495,
       "initial": 30000,
       "netPnl": -456.8981876110104,
       "profitFactor": 0,
-      "maxDrawdown": 0.01909355408241922,
+      "maxDrawdown": 0.01952239170444883,
       "winRate": 0,
       "avgWin": null,
       "avgLoss": -91.37963752220209,
@@ -220,9 +192,9 @@
       "fees": 141.87583866113508,
       "makerFills": 3,
       "takerFills": 7,
-      "openPositions": 1,
+      "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.019093554082419195
+      "drawdown": 0.019134868346075584
     },
     {
       "id": "trend-k2",
@@ -284,40 +256,40 @@
     {
       "id": "hourly-legacy",
       "label": "Previous hourly rules",
-      "equity": 29370.42501485402,
+      "equity": 29288.658067747936,
       "initial": 29975.046647868254,
-      "netPnl": -544.7773280037165,
-      "profitFactor": 0.5357593588373807,
+      "netPnl": -529.468331776005,
+      "profitFactor": 0.5488051627998034,
       "maxDrawdown": 0.04206991815310855,
-      "winRate": 0.35714285714285715,
-      "avgWin": 125.74062935527154,
+      "winRate": 0.4,
+      "avgWin": 107.33535716734487,
       "avgLoss": -130.38671942000826,
-      "closedTrades": 14,
-      "fees": 279.8169458111609,
-      "makerFills": 16,
-      "takerFills": 12,
-      "openPositions": 2,
+      "closedTrades": 15,
+      "fees": 304.65785806729025,
+      "makerFills": 17,
+      "takerFills": 13,
+      "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.042069918153108565
+      "drawdown": 0.041140687008825005
     },
     {
       "id": "lab-hourly",
       "label": "Lab hourly per-market rules",
-      "equity": 29102.375947139804,
+      "equity": 29021.35524575303,
       "initial": 29975.046647868254,
-      "netPnl": -813.3725645308724,
-      "profitFactor": 0.4789065217050457,
+      "netPnl": -798.2032857966736,
+      "profitFactor": 0.4886248384562241,
       "maxDrawdown": 0.045246780671469804,
-      "winRate": 0.29411764705882354,
-      "avgWin": 149.5046251602895,
+      "winRate": 0.3333333333333333,
+      "avgWin": 127.11540075594104,
       "avgLoss": -130.07464086102667,
-      "closedTrades": 17,
-      "fees": 352.2414789512192,
-      "makerFills": 19,
-      "takerFills": 15,
-      "openPositions": 2,
+      "closedTrades": 18,
+      "fees": 376.85568071990895,
+      "makerFills": 20,
+      "takerFills": 16,
+      "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.04524678067146981
+      "drawdown": 0.04432063121305163
     },
     {
       "id": "scout-daytrade",
@@ -360,11 +332,11 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28438.53135270088,
+      "equity": 28421.216208968126,
       "initial": 29865.26287940766,
       "netPnl": -1278.2293762330858,
       "profitFactor": 0.07783160218062561,
-      "maxDrawdown": 0.051653662557323156,
+      "maxDrawdown": 0.05177285168070036,
       "winRate": 0.2727272727272727,
       "avgWin": 35.96112544513417,
       "avgLoss": -173.26409407106104,
@@ -374,12 +346,12 @@
       "takerFills": 9,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.04891274916852084
+      "drawdown": 0.05177285168070034
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.019093554082419195,
+    "drawdown": 0.019134868346075584,
     "peak": 30071.67771191055,
     "sizeMultiplier": 1,
     "triggeredAt": null,
@@ -391,7 +363,7 @@
   ],
   "dispatch": [],
   "independentReview": {
-    "at": "2026-12-02T11:12:20.985Z",
+    "at": "2026-12-02T17:09:24.288Z",
     "scope": "public-demo-only",
     "ledgerChecks": [
       {
@@ -421,13 +393,13 @@
       {
         "id": "hourly-legacy",
         "ok": true,
-        "cashDifference": 1.2732925824820995e-11,
+        "cashDifference": 1.0913936421275139e-11,
         "problems": []
       },
       {
         "id": "lab-hourly",
         "ok": true,
-        "cashDifference": 3.637978807091713e-12,
+        "cashDifference": 5.4569682106375694e-12,
         "problems": []
       },
       {
@@ -449,24 +421,32 @@
         "problems": []
       }
     ],
-    "executionGapMinutes": 238.55576666666667,
-    "dailyReview": {
-      "date": "2026-12-02",
-      "repeated": false
-    },
-    "research": {
-      "lastRun": "2026-12-02T07:14:10.863Z",
-      "modelStatus": "collecting-data",
-      "trendStatus": "not-validated",
-      "nextWork": "Review fresh entry-frozen outcomes at the next due research cycle; retain all validation and promotion guards."
+    "adoptionGuardsChecked": true,
+    "dailyReviewRepeated": false,
+    "promotionChanged": false,
+    "executionGapMinutes": 226.82548333333332,
+    "feeAssumption": {
+      "liquidity": "taker",
+      "rate": 0.003,
+      "gross": 0.003,
+      "tier": "Advanced 2",
+      "observedAt": "2026-11-21T16:30:00Z",
+      "checkedAt": 1796231364.288,
+      "source": "Coinbase MCP saved snapshot",
+      "liveTierChecked": false,
+      "snapshotAgeSeconds": 952764.2880001068,
+      "stale": true,
+      "rebatePending": 0,
+      "rebateCredited": 0.00075,
+      "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
     },
     "blockers": [
-      "No scheduled GitHub trader receipt; latest updater 46810841046 failed with missing PAPER_STATE_KEY, previously confirmed from logs.",
-      "Latest publisher 46831210556 failed actions/configure-pages@v5; settings permissions remain unresolved.",
-      "Full-history isolated clone failed during ref creation. Filesystem was 97% used; exact cause not established. A shallow destination clone succeeded.",
-      "Missed observations cannot be reconstructed and limit claims about strategy quality."
+      "Latest scheduled updater 46810841046 failed; missing PAPER_STATE_KEY confirmed earlier from logs.",
+      "Latest learning 46922650373 failed; its logs confirm private key unavailable this cycle.",
+      "Latest publisher 46890651794 failed actions/configure-pages@v5. Destination secret/Pages settings permissions remain unresolved.",
+      "Health run 46899650034 succeeded but did not advance the trading receipt; no scheduled trader success is established.",
+      "Execution gaps and limited disk capacity remain operational constraints; shallow disposable checkouts reduce further disk growth."
     ],
-    "operationalFix": "Use a clean shallow destination clone to reduce disk consumption. Existing working copies and private files were preserved.",
-    "nextWork": "At next manager deadline reconcile main/challenger cash and new closed outcomes, track sampling and setup blockers, and review available disk capacity. Do not replay completed daily reviews or missed fits."
+    "nextWork": "Reconcile new observed outcomes, check execution coverage and available disk, and track destination secret/Pages permission blockers. Do not treat missing checks as strategy evidence."
   }
 }

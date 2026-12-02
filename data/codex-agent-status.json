@@ -3,45 +3,45 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-12-02T13:15:09.251Z",
-      "nextDueAt": "2026-12-02T14:00:00.000Z",
+      "completedAt": "2026-12-02T17:08:32.436Z",
+      "nextDueAt": "2026-12-02T18:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T14:00:00.000Z: inspect latest actual runs and receipt. If still beyond 135 minutes stale with no active trader, perform one guarded recovery. Use a clean shallow clone and remove only its verified published disposable copy afterward."
+      "nextWork": "At 2026-12-02T18:00:00.000Z: Inspect actual runs and receipt; recover only beyond 135 minutes stale with no active trader. Use shallow disposable checkout and clean it only after verified publication."
     },
     "researcher": {
-      "completedAt": "2026-12-02T12:09:59.624Z",
-      "nextDueAt": "2026-12-02T17:00:00.000Z",
+      "completedAt": "2026-12-02T17:08:58.216Z",
+      "nextDueAt": "2026-12-02T22:00:00.000Z",
       "status": "completed",
       "intervalHours": 5,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T17:00:00.000Z: review new entry-frozen outcomes, net expectancy and stress evidence; preserve risk/sample/promotion guards and record remaining sampling gaps."
+      "nextWork": "At 2026-12-02T22:00:00.000Z: Evaluate new entry-frozen after-cost outcomes, validation and no-rebate stress; retain risk/sample/promotion guards and disclose coverage gaps."
     },
     "manager": {
-      "completedAt": "2026-12-02T11:11:51.500Z",
-      "nextDueAt": "2026-12-02T17:00:00.000Z",
+      "completedAt": "2026-12-02T17:09:00.854Z",
+      "nextDueAt": "2026-12-02T23:00:00.000Z",
       "status": "completed",
       "intervalHours": 6,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T17:00:00.000Z: reconcile main/challenger ledgers, coverage gaps and stalled setup; check disk capacity and retain once-daily review guard."
+      "nextWork": "At 2026-12-02T23:00:00.000Z: Reconcile main/challenger journals, once-daily review, disk capacity and stalled setup permissions; preserve retained positions and caps."
     },
     "supervisor": {
-      "completedAt": "2026-12-02T07:14:37.180Z",
-      "nextDueAt": "2026-12-02T15:00:00.000Z",
+      "completedAt": "2026-12-02T17:09:03.493Z",
+      "nextDueAt": "2026-12-02T23:00:00.000Z",
       "status": "completed",
       "intervalHours": 8,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T15:00:00.000Z: Independently audit coverage, costs, adoption claims, encryption and unresolved destination secret/Pages blockers."
+      "nextWork": "At 2026-12-02T23:00:00.000Z: Independently audit costs, privacy, adoption/validation claims, observation gaps and unresolved destination secret/Pages blockers."
     }
   },
   "verification": {
-    "checkedAt": "2026-12-02T13:15:09.193Z",
+    "checkedAt": "2026-12-02T17:08:32.361Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-12-02T13:15:11.019Z",
+      "checkedAt": "2026-12-02T17:09:24.288Z",
       "activeUpdater": false,
       "latestUpdater": {
         "runId": 46810841046,
@@ -51,24 +51,35 @@
         "exactCause": "PAPER_STATE_KEY unavailable, confirmed in failed-step logs"
       },
       "latestLearning": {
-        "runId": 46811685571,
+        "runId": 46922650373,
         "event": "schedule",
-        "conclusion": "failure"
+        "conclusion": "failure",
+        "exactCause": "Private key unavailable, confirmed in this cycle logs"
       },
       "latestPublisher": {
-        "runId": 46878531992,
+        "runId": 46890651794,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
-      "recovery": null,
-      "note": "Receipt is over two hours old but below the 135-minute verifier recovery threshold. Dedicated trader task remains separate. Actual updater/learning runs unchanged; Pages setup failure persists.",
+      "recovery": {
+        "at": "2026-12-02T17:07:38.901Z",
+        "event": "codex-recovery",
+        "priorGapMinutes": 226.82548333333332
+      },
+      "note": "One guarded recovery and all four due roles once. Missed cycles not replayed. Health workflow success is not trading execution evidence.",
       "receipt": {
-        "lastSuccessfulAt": "2026-12-02T11:11:22.070Z",
-        "ageMinutes": 123.8158,
+        "lastSuccessfulAt": "2026-12-02T17:07:38.901Z",
+        "ageMinutes": 1.75715,
         "stale": false
+      },
+      "latestHealth": {
+        "runId": 46899650034,
+        "event": "schedule",
+        "conclusion": "success",
+        "tradingReceiptAdvanced": false
       }
     },
-    "nextWork": "At 2026-12-02T14:00:00.000Z: inspect latest actual runs and receipt. If still beyond 135 minutes stale with no active trader, perform one guarded recovery. Use a clean shallow clone and remove only its verified published disposable copy afterward."
+    "nextWork": "At 2026-12-02T18:00:00.000Z: Inspect actual runs and receipt; recover only beyond 135 minutes stale with no active trader. Use shallow disposable checkout and clean it only after verified publication."
   }
 }
