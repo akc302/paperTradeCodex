@@ -1,15 +1,14 @@
 {
-  "at": "2026-12-02T05:15:52.356Z",
+  "at": "2026-12-02T07:14:57.618Z",
   "goal": 85000,
   "start": 30000,
-  "equity": 29543.10181238899,
-  "remaining": 55456.898187611005,
-  "progressPct": -0.8307239774745605,
+  "equity": 29533.531794594775,
+  "remaining": 55466.468205405225,
+  "progressPct": -0.8481240098276811,
   "onTrack": false,
   "verdict": "needs-attention",
   "issues": [
-    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard.",
-    "No new paper entry for 108h; current rules may be too strict for this market."
+    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard."
   ],
   "last24h": {
     "closedTrades": 0,
@@ -28,7 +27,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "11.0 days"
+        "value": "11.1 days"
       },
       {
         "id": "sample",
@@ -90,7 +89,7 @@
   "nextStep": "Review flagged evidence and operational gaps. No automatic risk changes.",
   "scope": "paperTradeCodex only; two-hour execution; no real orders",
   "independentReview": {
-    "at": "2026-12-02T05:15:52.355Z",
+    "at": "2026-12-02T07:14:57.618Z",
     "scope": "public-demo-only",
     "ledgerChecks": [
       {
@@ -120,7 +119,7 @@
       {
         "id": "hourly-legacy",
         "ok": true,
-        "cashDifference": 1.0913936421275139e-11,
+        "cashDifference": 1.2732925824820995e-11,
         "problems": []
       },
       {
@@ -132,7 +131,7 @@
       {
         "id": "scout-daytrade",
         "ok": true,
-        "cashDifference": -3.637978807091713e-12,
+        "cashDifference": 0,
         "problems": []
       },
       {
@@ -144,36 +143,33 @@
       {
         "id": "daytrader-range",
         "ok": true,
-        "cashDifference": -3.637978807091713e-12,
+        "cashDifference": -7.275957614183426e-12,
         "problems": []
       }
     ],
     "adoptionGuardsChecked": true,
-    "noChallengerPromotion": true,
-    "executionGapHours": 94.9802386111111,
     "feeAssumption": {
       "liquidity": "taker",
       "rate": 0.003,
       "gross": 0.003,
       "tier": "Advanced 2",
       "observedAt": "2026-11-21T16:30:00Z",
-      "checkedAt": 1796188552.356,
+      "checkedAt": 1796195697.618,
       "source": "Coinbase MCP saved snapshot",
       "liveTierChecked": false,
-      "snapshotAgeSeconds": 909952.3559999466,
+      "snapshotAgeSeconds": 917097.6180000305,
       "stale": true,
       "rebatePending": 0,
       "rebateCredited": 0.00075,
       "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
     },
+    "privacy": "Private review uses only private state; encrypted envelope retained. No source imports or real orders.",
+    "claims": "Recent Codex checks do not prove GitHub timer reliability. Relative improvements can remain losing. Missing observations prevent attributing all inactivity to rules.",
     "blockers": [
-      "Latest scheduled updater 46810841046 failed; failed-step logs confirm PAPER_STATE_KEY unavailable.",
-      "Latest learning 46811685571 failed its collect/research/save step; exact cause not inspected this cycle.",
-      "Latest publisher 46115755732 failed actions/configure-pages@v5. Existing settings permission limitation remains unresolved.",
-      "Codex messages accumulated without successful receipt advancement; exact delivery/execution cause unverified. No guarantee of scheduler reliability."
+      "Latest updater 46810841046 failed; missing PAPER_STATE_KEY confirmed in its logs during prior cycle. No newer updater observed.",
+      "Publisher 46822903893 failed at actions/configure-pages@v5. Existing destination secret/Pages permission limitations persist.",
+      "Learning 46811685571 failed; no newer successful observation evidence."
     ],
-    "nextWork": "Reconcile next observed checks and new closed outcomes; do not attribute missing execution to strategy quality. Owner must resolve destination Actions secret and Pages settings through authorized settings access.",
-    "claims": "No proven profitable edge or timer reliability. Public and private review inputs kept separate. Publication audit required before push.",
-    "privacy": "Private state stays encrypted; key remains process-local; no source imports or real orders."
+    "nextWork": "Reassess coverage and forward outcomes at the next due review; verify costs, claims, privacy and unresolved settings limitations without changing caps."
   }
 }

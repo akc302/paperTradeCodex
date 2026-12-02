@@ -3,20 +3,20 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-12-02T06:12:28.960Z",
-      "nextDueAt": "2026-12-02T07:00:00.000Z",
+      "completedAt": "2026-12-02T07:14:09.098Z",
+      "nextDueAt": "2026-12-02T08:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T07:00:00.000Z: inspect destination workflow events and fresh receipt; coordinate due researcher/supervisor reviews. Recover only beyond 135 minutes stale with no active trader, preserving the two-hour guard."
+      "nextWork": "At 2026-12-02T08:00:00.000Z: Inspect latest actual runs and trading receipt. Recover only when beyond 135 minutes stale and no trader active; preserve 7200-second guard."
     },
     "researcher": {
-      "completedAt": "2026-12-02T05:13:25.643Z",
-      "nextDueAt": "2026-12-02T07:00:00.000Z",
+      "completedAt": "2026-12-02T07:14:34.353Z",
+      "nextDueAt": "2026-12-02T12:00:00.000Z",
       "status": "completed",
       "intervalHours": 5,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T07:00:00.000Z: Collect entry-frozen forward outcomes under adopted rules; compare after-cost wins/losses and stress results. Avoid new fits before due time; no profitability claim from relative improvement."
+      "nextWork": "At 2026-12-02T12:00:00.000Z: Review new entry-frozen after-cost outcomes and stress evidence under retained rules. No extra fit before deadline; preserve sample and promotion guards."
     },
     "manager": {
       "completedAt": "2026-12-02T05:15:37.172Z",
@@ -27,21 +27,21 @@
       "nextWork": "At 2026-12-02T11:00:00.000Z: Reconcile main and challenger journals, verify daily review once per UTC date, and track unresolved delivery gap and destination setup permissions."
     },
     "supervisor": {
-      "completedAt": "2026-12-02T05:15:40.317Z",
-      "nextDueAt": "2026-12-02T07:00:00.000Z",
+      "completedAt": "2026-12-02T07:14:37.180Z",
+      "nextDueAt": "2026-12-02T15:00:00.000Z",
       "status": "completed",
       "intervalHours": 8,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T07:00:00.000Z: Independently audit observation coverage, adopted-rule claims, modeled costs/rebates, private publication boundaries and unresolved secret/Pages blockers."
+      "nextWork": "At 2026-12-02T15:00:00.000Z: Independently audit coverage, costs, adoption claims, encryption and unresolved destination secret/Pages blockers."
     }
   },
   "verification": {
-    "checkedAt": "2026-12-02T06:12:28.909Z",
+    "checkedAt": "2026-12-02T07:14:09.025Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-12-02T06:12:30.625Z",
+      "checkedAt": "2026-12-02T07:14:57.618Z",
       "activeUpdater": false,
       "latestUpdater": {
         "runId": 46810841046,
@@ -56,19 +56,19 @@
         "conclusion": "failure"
       },
       "latestPublisher": {
-        "runId": 46815906867,
+        "runId": 46822903893,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
       "recovery": null,
-      "note": "Receipt fresh, so no recovery. Latest updater and learning runs unchanged since prior inspection. New publisher run failed at Pages configuration; existing destination setup blockers persist.",
+      "note": "Dedicated trader completed one guarded due check. Verifier, researcher and supervisor due; manager not due. GitHub events reviewed separately.",
       "receipt": {
-        "lastSuccessfulAt": "2026-12-02T05:11:58.010Z",
-        "ageMinutes": 60.5436,
+        "lastSuccessfulAt": "2026-12-02T07:12:48.724Z",
+        "ageMinutes": 2.148833333333333,
         "stale": false
       }
     },
-    "nextWork": "At 2026-12-02T07:00:00.000Z: inspect destination workflow events and fresh receipt; coordinate due researcher/supervisor reviews. Recover only beyond 135 minutes stale with no active trader, preserving the two-hour guard."
+    "nextWork": "At 2026-12-02T08:00:00.000Z: Inspect latest actual runs and trading receipt. Recover only when beyond 135 minutes stale and no trader active; preserve 7200-second guard."
   }
 }
