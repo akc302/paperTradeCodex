@@ -3,12 +3,12 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-12-02T05:13:01.138Z",
-      "nextDueAt": "2026-12-02T06:00:00.000Z",
+      "completedAt": "2026-12-02T06:12:28.960Z",
+      "nextDueAt": "2026-12-02T07:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T06:00:00.000Z: Inspect actual destination workflow events and receipt freshness; confirm no active trader before any recovery beyond 135 minutes. Escalate continuing missing-secret and Pages failures."
+      "nextWork": "At 2026-12-02T07:00:00.000Z: inspect destination workflow events and fresh receipt; coordinate due researcher/supervisor reviews. Recover only beyond 135 minutes stale with no active trader, preserving the two-hour guard."
     },
     "researcher": {
       "completedAt": "2026-12-02T05:13:25.643Z",
@@ -36,12 +36,12 @@
     }
   },
   "verification": {
-    "checkedAt": "2026-12-02T05:13:01.079Z",
+    "checkedAt": "2026-12-02T06:12:28.909Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-12-02T05:15:52.355Z",
+      "checkedAt": "2026-12-02T06:12:30.625Z",
       "activeUpdater": false,
       "latestUpdater": {
         "runId": 46810841046,
@@ -56,18 +56,19 @@
         "conclusion": "failure"
       },
       "latestPublisher": {
-        "runId": 46115755732,
+        "runId": 46815906867,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
-      "recovery": {
-        "at": "2026-12-02T05:11:58.010Z",
-        "event": "codex-recovery",
-        "priorGapHours": 94.9802386111111
-      },
-      "note": "One guarded recovery; all currently due roles run once. Missed cycles not replayed. Requests are not proof of execution."
+      "recovery": null,
+      "note": "Receipt fresh, so no recovery. Latest updater and learning runs unchanged since prior inspection. New publisher run failed at Pages configuration; existing destination setup blockers persist.",
+      "receipt": {
+        "lastSuccessfulAt": "2026-12-02T05:11:58.010Z",
+        "ageMinutes": 60.5436,
+        "stale": false
+      }
     },
-    "nextWork": "At 2026-12-02T06:00:00.000Z: Inspect actual destination workflow events and receipt freshness; confirm no active trader before any recovery beyond 135 minutes. Escalate continuing missing-secret and Pages failures."
+    "nextWork": "At 2026-12-02T07:00:00.000Z: inspect destination workflow events and fresh receipt; coordinate due researcher/supervisor reviews. Recover only beyond 135 minutes stale with no active trader, preserving the two-hour guard."
   }
 }
