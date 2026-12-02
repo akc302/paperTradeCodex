@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T05:15:52.356Z",
+  "generatedAt": "2026-12-02T11:11:48.455Z",
   "goal": 85000,
-  "equity": 29543.10181238899,
+  "equity": 29497.502507169105,
   "startingEquity": 30000,
-  "progressToGoal": -0.008307239774745605,
-  "returnPct": -0.01522993958703361,
-  "drawdown": 0.017577200200978617,
-  "openPositions": 0,
+  "progressToGoal": -0.009136318051470815,
+  "returnPct": -0.016749916427696493,
+  "drawdown": 0.01909355408241922,
+  "openPositions": 1,
   "last24h": {
     "closedTrades": 0,
     "wins": 0,
@@ -63,35 +63,57 @@
     },
     "AVAX-USD": {
       "strategy": "aggressive",
-      "approach": "wider-stop",
-      "decision": "adopt-improvement"
+      "approach": "current",
+      "decision": "keep"
     }
   },
   "agents": {
     "trader": {
       "role": "Codex paper trader every 2 hours",
-      "lastRunMinutesAgo": 4,
+      "lastRunMinutesAgo": 0,
       "healthy": true
     },
     "researcher": {
       "role": "Codex every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 4,
       "healthy": true,
-      "sweep": null,
+      "sweep": {
+        "at": "2026-11-23T17:17:43.630Z",
+        "source": "data/history 1h (1 year)",
+        "days": 364.8,
+        "rulesTested": 38,
+        "passingAllWindows": 0,
+        "regime": {
+          "coinsInUptrend": [],
+          "share": 0,
+          "state": "down",
+          "btc7dPct": -6.36,
+          "btc30dPct": -24.56
+        },
+        "best": {
+          "config": {
+            "strategy": "dip-6h",
+            "dipRsi": 30,
+            "stopAtrMultiplier": 2,
+            "rewardRisk": 2,
+            "maxHoldHours": 48
+          },
+          "unseen": {
+            "trades": 15,
+            "winRate": 0.6666666666666666,
+            "net": 466.2,
+            "profitFactor": 1.83
+          }
+        }
+      },
       "latestNote": {
-        "at": "2026-12-02T05:15:52.355Z",
+        "at": "2026-12-02T07:14:57.618Z",
         "tradesReviewed": 5,
         "losses": 5,
         "findings": 8,
-        "changes": 1,
-        "adopted": [
-          {
-            "product": "AVAX-USD",
-            "approach": "wider-stop",
-            "decision": "adopt-improvement"
-          }
-        ],
-        "nextIdea": "Gather new entry-frozen forward outcomes after service recovery; evaluate net expectancy and no-rebate/double-slippage stress. Prioritize observation coverage; retain all sample, risk and promotion guards."
+        "changes": 0,
+        "adopted": [],
+        "nextIdea": "Evaluate new entry-frozen forward outcomes, net expectancy, target/time exits, drawdown and no-rebate stress. Retain risk and promotion guards; prioritize reliable observation coverage."
       }
     },
     "verifier": {
@@ -119,7 +141,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "11.0 days"
+        "value": "11.3 days"
       },
       {
         "id": "sample",
@@ -149,7 +171,7 @@
         "id": "drawdown",
         "label": "Max drawdown 10% or less over 28 days",
         "pass": true,
-        "value": "1.8%"
+        "value": "1.9%"
       },
       {
         "id": "validated",
@@ -174,23 +196,23 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 29543.10181238899,
+    "equity": 29497.502507169105,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 11.219355972221605,
-    "dailyGrowth": -0.001366978134391239,
+    "spanDays": 11.466533043980599,
+    "dailyGrowth": -0.0014720532139460563,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: aggressive",
-      "equity": 29543.10181238899,
+      "equity": 29497.502507169105,
       "initial": 30000,
       "netPnl": -456.8981876110104,
       "profitFactor": 0,
-      "maxDrawdown": 0.017577200200978617,
+      "maxDrawdown": 0.01909355408241922,
       "winRate": 0,
       "avgWin": null,
       "avgLoss": -91.37963752220209,
@@ -198,9 +220,9 @@
       "fees": 141.87583866113508,
       "makerFills": 3,
       "takerFills": 7,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.017577200200978638
+      "drawdown": 0.019093554082419195
     },
     {
       "id": "trend-k2",
@@ -262,11 +284,11 @@
     {
       "id": "hourly-legacy",
       "label": "Previous hourly rules",
-      "equity": 29430.269319864547,
+      "equity": 29370.42501485402,
       "initial": 29975.046647868254,
       "netPnl": -544.7773280037165,
       "profitFactor": 0.5357593588373807,
-      "maxDrawdown": 0.04011806829163016,
+      "maxDrawdown": 0.04206991815310855,
       "winRate": 0.35714285714285715,
       "avgWin": 125.74062935527154,
       "avgLoss": -130.38671942000826,
@@ -274,18 +296,18 @@
       "fees": 279.8169458111609,
       "makerFills": 16,
       "takerFills": 12,
-      "openPositions": 0,
+      "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.040118068291630116
+      "drawdown": 0.042069918153108565
     },
     {
       "id": "lab-hourly",
       "label": "Lab hourly per-market rules",
-      "equity": 29161.674083337384,
+      "equity": 29102.375947139804,
       "initial": 29975.046647868254,
       "netPnl": -813.3725645308724,
       "profitFactor": 0.4789065217050457,
-      "maxDrawdown": 0.04330140389063054,
+      "maxDrawdown": 0.045246780671469804,
       "winRate": 0.29411764705882354,
       "avgWin": 149.5046251602895,
       "avgLoss": -130.07464086102667,
@@ -293,28 +315,28 @@
       "fees": 352.2414789512192,
       "makerFills": 19,
       "takerFills": 15,
-      "openPositions": 0,
+      "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.04330140389063053
+      "drawdown": 0.04524678067146981
     },
     {
       "id": "scout-daytrade",
       "label": "Day-trade scout: support bounce (1.5% zone), 4h hold, 1/4 risk",
-      "equity": 29546.248813653292,
+      "equity": 29471.600617721408,
       "initial": 29788.7180982152,
-      "netPnl": -242.469284561902,
-      "profitFactor": 0.21516625100720121,
+      "netPnl": -317.11748049379,
+      "profitFactor": 0.17329419622984513,
       "maxDrawdown": 0.011075902766565674,
-      "winRate": 0.25,
+      "winRate": 0.2222222222222222,
       "avgWin": 33.237107228464374,
-      "avgLoss": -51.49058316980512,
-      "closedTrades": 8,
-      "fees": 184.5112156305355,
-      "makerFills": 8,
-      "takerFills": 8,
+      "avgLoss": -54.7988135643884,
+      "closedTrades": 9,
+      "fees": 209.25401066847422,
+      "makerFills": 9,
+      "takerFills": 9,
       "openPositions": 0,
       "pause": "normal",
-      "drawdown": 0.008139634735622736
+      "drawdown": 0.010645556463632855
     },
     {
       "id": "scout-dip6h",
@@ -338,26 +360,26 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28660.718384815624,
+      "equity": 28438.53135270088,
       "initial": 29865.26287940766,
-      "netPnl": -823.1096432897461,
-      "profitFactor": 0.11587989819605764,
-      "maxDrawdown": 0.03410525451752236,
-      "winRate": 0.3,
+      "netPnl": -1278.2293762330858,
+      "profitFactor": 0.07783160218062561,
+      "maxDrawdown": 0.051653662557323156,
+      "winRate": 0.2727272727272727,
       "avgWin": 35.96112544513417,
-      "avgLoss": -132.99900280359267,
-      "closedTrades": 10,
-      "fees": 339.7222294539595,
-      "makerFills": 12,
-      "takerFills": 8,
+      "avgLoss": -173.26409407106104,
+      "closedTrades": 11,
+      "fees": 387.6681357877061,
+      "makerFills": 13,
+      "takerFills": 9,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.031056308721700843
+      "drawdown": 0.04891274916852084
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.017577200200978638,
+    "drawdown": 0.019093554082419195,
     "peak": 30071.67771191055,
     "sizeMultiplier": 1,
     "triggeredAt": null,
@@ -365,12 +387,11 @@
   },
   "verdict": "needs-attention",
   "issues": [
-    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard.",
-    "No new paper entry for 108h; current rules may be too strict for this market."
+    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard."
   ],
   "dispatch": [],
   "independentReview": {
-    "at": "2026-12-02T05:15:52.355Z",
+    "at": "2026-12-02T11:12:20.985Z",
     "scope": "public-demo-only",
     "ledgerChecks": [
       {
@@ -400,7 +421,7 @@
       {
         "id": "hourly-legacy",
         "ok": true,
-        "cashDifference": 1.0913936421275139e-11,
+        "cashDifference": 1.2732925824820995e-11,
         "problems": []
       },
       {
@@ -412,7 +433,7 @@
       {
         "id": "scout-daytrade",
         "ok": true,
-        "cashDifference": -3.637978807091713e-12,
+        "cashDifference": 0,
         "problems": []
       },
       {
@@ -424,34 +445,28 @@
       {
         "id": "daytrader-range",
         "ok": true,
-        "cashDifference": -3.637978807091713e-12,
+        "cashDifference": -7.275957614183426e-12,
         "problems": []
       }
     ],
-    "adoptionGuardsChecked": true,
-    "noChallengerPromotion": true,
-    "executionGapHours": 94.9802386111111,
-    "feeAssumption": {
-      "liquidity": "taker",
-      "rate": 0.003,
-      "gross": 0.003,
-      "tier": "Advanced 2",
-      "observedAt": "2026-11-21T16:30:00Z",
-      "checkedAt": 1796188552.356,
-      "source": "Coinbase MCP saved snapshot",
-      "liveTierChecked": false,
-      "snapshotAgeSeconds": 909952.3559999466,
-      "stale": true,
-      "rebatePending": 0,
-      "rebateCredited": 0.00075,
-      "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
+    "executionGapMinutes": 238.55576666666667,
+    "dailyReview": {
+      "date": "2026-12-02",
+      "repeated": false
+    },
+    "research": {
+      "lastRun": "2026-12-02T07:14:10.863Z",
+      "modelStatus": "collecting-data",
+      "trendStatus": "not-validated",
+      "nextWork": "Review fresh entry-frozen outcomes at the next due research cycle; retain all validation and promotion guards."
     },
     "blockers": [
-      "Latest scheduled updater 46810841046 failed; failed-step logs confirm PAPER_STATE_KEY unavailable.",
-      "Latest learning 46811685571 failed its collect/research/save step; exact cause not inspected this cycle.",
-      "Latest publisher 46115755732 failed actions/configure-pages@v5. Existing settings permission limitation remains unresolved.",
-      "Codex messages accumulated without successful receipt advancement; exact delivery/execution cause unverified. No guarantee of scheduler reliability."
+      "No scheduled GitHub trader receipt; latest updater 46810841046 failed with missing PAPER_STATE_KEY, previously confirmed from logs.",
+      "Latest publisher 46831210556 failed actions/configure-pages@v5; settings permissions remain unresolved.",
+      "Full-history isolated clone failed during ref creation. Filesystem was 97% used; exact cause not established. A shallow destination clone succeeded.",
+      "Missed observations cannot be reconstructed and limit claims about strategy quality."
     ],
-    "nextWork": "Reconcile next observed checks and new closed outcomes; do not attribute missing execution to strategy quality. Owner must resolve destination Actions secret and Pages settings through authorized settings access."
+    "operationalFix": "Use a clean shallow destination clone to reduce disk consumption. Existing working copies and private files were preserved.",
+    "nextWork": "At next manager deadline reconcile main/challenger cash and new closed outcomes, track sampling and setup blockers, and review available disk capacity. Do not replay completed daily reviews or missed fits."
   }
 }

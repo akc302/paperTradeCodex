@@ -3,12 +3,12 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-12-02T07:14:09.098Z",
-      "nextDueAt": "2026-12-02T08:00:00.000Z",
+      "completedAt": "2026-12-02T11:11:48.347Z",
+      "nextDueAt": "2026-12-02T12:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T08:00:00.000Z: Inspect latest actual runs and trading receipt. Recover only when beyond 135 minutes stale and no trader active; preserve 7200-second guard."
+      "nextWork": "At 2026-12-02T12:00:00.000Z: inspect actual workflow events and receipt; use a clean shallow destination checkout while disk is constrained. Recovery only beyond 135 minutes stale with no active trader."
     },
     "researcher": {
       "completedAt": "2026-12-02T07:14:34.353Z",
@@ -19,12 +19,12 @@
       "nextWork": "At 2026-12-02T12:00:00.000Z: Review new entry-frozen after-cost outcomes and stress evidence under retained rules. No extra fit before deadline; preserve sample and promotion guards."
     },
     "manager": {
-      "completedAt": "2026-12-02T05:15:37.172Z",
-      "nextDueAt": "2026-12-02T11:00:00.000Z",
+      "completedAt": "2026-12-02T11:11:51.500Z",
+      "nextDueAt": "2026-12-02T17:00:00.000Z",
       "status": "completed",
       "intervalHours": 6,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 2026-12-02T11:00:00.000Z: Reconcile main and challenger journals, verify daily review once per UTC date, and track unresolved delivery gap and destination setup permissions."
+      "nextWork": "At 2026-12-02T17:00:00.000Z: reconcile main/challenger ledgers, coverage gaps and stalled setup; check disk capacity and retain once-daily review guard."
     },
     "supervisor": {
       "completedAt": "2026-12-02T07:14:37.180Z",
@@ -36,12 +36,12 @@
     }
   },
   "verification": {
-    "checkedAt": "2026-12-02T07:14:09.025Z",
+    "checkedAt": "2026-12-02T11:11:48.281Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-12-02T07:14:57.618Z",
+      "checkedAt": "2026-12-02T11:12:20.985Z",
       "activeUpdater": false,
       "latestUpdater": {
         "runId": 46810841046,
@@ -56,19 +56,23 @@
         "conclusion": "failure"
       },
       "latestPublisher": {
-        "runId": 46822903893,
+        "runId": 46831210556,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
-      "recovery": null,
-      "note": "Dedicated trader completed one guarded due check. Verifier, researcher and supervisor due; manager not due. GitHub events reviewed separately.",
+      "recovery": {
+        "at": "2026-12-02T11:11:22.070Z",
+        "event": "codex-recovery",
+        "priorGapMinutes": 238.55576666666667
+      },
+      "note": "One guarded recovery after stale receipt and no active updater. Only verifier and manager were due. No missed cycles replayed; shallow clone used after checkout failure.",
       "receipt": {
-        "lastSuccessfulAt": "2026-12-02T07:12:48.724Z",
-        "ageMinutes": 2.148833333333333,
+        "lastSuccessfulAt": "2026-12-02T11:11:22.070Z",
+        "ageMinutes": 0.9821833333333333,
         "stale": false
       }
     },
-    "nextWork": "At 2026-12-02T08:00:00.000Z: Inspect latest actual runs and trading receipt. Recover only when beyond 135 minutes stale and no trader active; preserve 7200-second guard."
+    "nextWork": "At 2026-12-02T12:00:00.000Z: inspect actual workflow events and receipt; use a clean shallow destination checkout while disk is constrained. Recovery only beyond 135 minutes stale with no active trader."
   }
 }
