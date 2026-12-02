@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T01:16:33.093Z",
+  "at": "2026-12-02T05:15:52.356Z",
   "goal": 85000,
   "start": 30000,
   "equity": 29543.10181238899,
@@ -8,15 +8,16 @@
   "onTrack": false,
   "verdict": "needs-attention",
   "issues": [
-    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard."
+    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard.",
+    "No new paper entry for 108h; current rules may be too strict for this market."
   ],
   "last24h": {
-    "closedTrades": 3,
+    "closedTrades": 0,
     "wins": 0,
-    "winRate": 0,
-    "netPnl": -322.1610670186682,
-    "grossFees": 99.67056984487003,
-    "rebatesCredited": 24.917642461217508
+    "winRate": null,
+    "netPnl": 0,
+    "grossFees": 0,
+    "rebatesCredited": 0
   },
   "readiness": {
     "ready": false,
@@ -27,7 +28,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "6.9 days"
+        "value": "11.0 days"
       },
       {
         "id": "sample",
@@ -51,7 +52,7 @@
         "id": "weekly",
         "label": "Profitable in each of the last 4 weeks",
         "pass": false,
-        "value": "$-457 / $0 / $0 / $0"
+        "value": "$-322 / $-135 / $0 / $0"
       },
       {
         "id": "drawdown",
@@ -69,7 +70,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "39%"
+        "value": "2%"
       },
       {
         "id": "integrity",
@@ -89,17 +90,90 @@
   "nextStep": "Review flagged evidence and operational gaps. No automatic risk changes.",
   "scope": "paperTradeCodex only; two-hour execution; no real orders",
   "independentReview": {
-    "at": "2026-11-28T01:16:27.663Z",
-    "allLedgersBalanced": true,
-    "scopedNotesVerified": true,
-    "feeSnapshotStale": true,
-    "liveFeeTierVerified": false,
-    "findings": [
-      "Relative-improvement adoption is not validated-edge status; small samples and repeated overlapping fits limit claims.",
-      "Risk caps and closed trade history preserved. Daily proposals retained, and no challenger promoted.",
-      "Two-hour checks cannot continuously observe stops or pending fills; successful local recovery does not prove scheduler reliability.",
-      "Privacy audit must pass before publication; private metrics remain encrypted."
+    "at": "2026-12-02T05:15:52.355Z",
+    "scope": "public-demo-only",
+    "ledgerChecks": [
+      {
+        "id": "main",
+        "ok": true,
+        "cashDifference": 3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "trend-k2",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "trend-k4",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "lab-trend",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "hourly-legacy",
+        "ok": true,
+        "cashDifference": 1.0913936421275139e-11,
+        "problems": []
+      },
+      {
+        "id": "lab-hourly",
+        "ok": true,
+        "cashDifference": 3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "scout-daytrade",
+        "ok": true,
+        "cashDifference": -3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "scout-dip6h",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "daytrader-range",
+        "ok": true,
+        "cashDifference": -3.637978807091713e-12,
+        "problems": []
+      }
     ],
-    "nextWork": "Recheck after-cost forward evidence, manager/research conclusions, privacy, fee assumptions and unresolved workflow/setup failures on the next due cycle."
+    "adoptionGuardsChecked": true,
+    "noChallengerPromotion": true,
+    "executionGapHours": 94.9802386111111,
+    "feeAssumption": {
+      "liquidity": "taker",
+      "rate": 0.003,
+      "gross": 0.003,
+      "tier": "Advanced 2",
+      "observedAt": "2026-11-21T16:30:00Z",
+      "checkedAt": 1796188552.356,
+      "source": "Coinbase MCP saved snapshot",
+      "liveTierChecked": false,
+      "snapshotAgeSeconds": 909952.3559999466,
+      "stale": true,
+      "rebatePending": 0,
+      "rebateCredited": 0.00075,
+      "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
+    },
+    "blockers": [
+      "Latest scheduled updater 46810841046 failed; failed-step logs confirm PAPER_STATE_KEY unavailable.",
+      "Latest learning 46811685571 failed its collect/research/save step; exact cause not inspected this cycle.",
+      "Latest publisher 46115755732 failed actions/configure-pages@v5. Existing settings permission limitation remains unresolved.",
+      "Codex messages accumulated without successful receipt advancement; exact delivery/execution cause unverified. No guarantee of scheduler reliability."
+    ],
+    "nextWork": "Reconcile next observed checks and new closed outcomes; do not attribute missing execution to strategy quality. Owner must resolve destination Actions secret and Pages settings through authorized settings access.",
+    "claims": "No proven profitable edge or timer reliability. Public and private review inputs kept separate. Publication audit required before push.",
+    "privacy": "Private state stays encrypted; key remains process-local; no source imports or real orders."
   }
 }

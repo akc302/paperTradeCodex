@@ -583,6 +583,78 @@
       "adopted": [],
       "nextIdea": "Gather new frozen entry outcomes and assess after-cost expectancy, time/stop exits, target reach, drawdown and no-rebate stress under the retained rules. Preserve sample, validation, promotion and risk guards.",
       "historyScope": "24 public series refreshed: hourly through 2026-11-28 05:00 UTC, six-hour through 00:00 and daily through November 27. Legacy sweep not rerun."
+    },
+    {
+      "at": "2026-12-02T05:15:52.355Z",
+      "scope": "public-demo-only",
+      "tradesReviewed": 5,
+      "losses": 5,
+      "findings": [
+        "Costs were $141.88 (31% of the net loss); each trade needs ~0.70% to break even.",
+        "Before costs, entries still lost $315.02: entry timing had no edge.",
+        "4/5 trades ended on the time exit before target or stop.",
+        "Target touched on 0/5 trades; average best move after entry 0.87% vs average target 5.14%.",
+        "Executed-outcome model collecting-data: 5/100 entry-frozen closes; trend not-validated.",
+        "94.98 hour gap between successful checks. Missing observations and fills were not reconstructed; missing entries cannot establish strict rules or strategy failure.",
+        "Adoption guards were independently checked. Relative improvement can still lose money; it does not establish a profitable edge. Overlapping research windows limit inference.",
+        "Daily proposals retain insufficient-evidence guards; no challenger promotion. Saved fees and modeled rebates are not live fee-tier verification."
+      ],
+      "changes": [
+        {
+          "product": "AVAX-USD",
+          "approach": "wider-stop",
+          "decision": "adopt-improvement"
+        }
+      ],
+      "adopted": [
+        {
+          "product": "AVAX-USD",
+          "approach": "wider-stop",
+          "decision": "adopt-improvement"
+        }
+      ],
+      "adoptionEvidence": [
+        {
+          "product": "AVAX-USD",
+          "approach": "wider-stop",
+          "decision": "adopt-improvement",
+          "finalTest": {
+            "candidate": {
+              "returnPct": -0.0021896728602983787,
+              "drawdown": 0.01871457791484577,
+              "closedTrades": 17,
+              "winRate": 0.47058823529411764,
+              "netPnl": -21.896728602983345,
+              "grossFees": 251.23134432458707,
+              "rebatesCredited": 62.80783608114677,
+              "expectancy": -1.2880428589990203
+            },
+            "baseline": {
+              "returnPct": -0.0024886880177269633,
+              "drawdown": 0.021216454533925462,
+              "closedTrades": 17,
+              "winRate": 0.47058823529411764,
+              "netPnl": -24.886880177272857,
+              "grossFees": 251.51417916396767,
+              "rebatesCredited": 62.87854479099192,
+              "expectancy": -1.4639341280748739
+            }
+          },
+          "stress": {
+            "returnPct": -0.01188742234242345,
+            "drawdown": 0.025109118762270108,
+            "closedTrades": 17,
+            "winRate": 0.23529411764705882,
+            "netPnl": -118.87422342423699,
+            "grossFees": 250.02289949831086,
+            "rebatesCredited": 0,
+            "expectancy": -6.992601377896293
+          },
+          "validated": false
+        }
+      ],
+      "nextIdea": "Gather new entry-frozen forward outcomes after service recovery; evaluate net expectancy and no-rebate/double-slippage stress. Prioritize observation coverage; retain all sample, risk and promotion guards.",
+      "historyScope": "24 public candle series refreshed on 2026-12-02; completed bars only."
     }
   ]
 }

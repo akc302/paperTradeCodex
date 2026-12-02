@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T06:14:52.909Z",
+  "generatedAt": "2026-12-02T05:15:52.356Z",
   "goal": 85000,
   "equity": 29543.10181238899,
   "startingEquity": 30000,
@@ -9,12 +9,12 @@
   "drawdown": 0.017577200200978617,
   "openPositions": 0,
   "last24h": {
-    "closedTrades": 3,
+    "closedTrades": 0,
     "wins": 0,
-    "winRate": 0,
-    "netPnl": -322.1610670186682,
-    "grossFees": 99.67056984487003,
-    "rebatesCredited": 24.917642461217508
+    "winRate": null,
+    "netPnl": 0,
+    "grossFees": 0,
+    "rebatesCredited": 0
   },
   "allTime": {
     "closedTrades": 5,
@@ -28,7 +28,7 @@
   "rulesInUse": {
     "BTC-USD": {
       "strategy": "aggressive",
-      "approach": "wider-stop",
+      "approach": "aggressive-day-hold",
       "decision": "keep"
     },
     "ETH-USD": {
@@ -64,56 +64,34 @@
     "AVAX-USD": {
       "strategy": "aggressive",
       "approach": "wider-stop",
-      "decision": "keep"
+      "decision": "adopt-improvement"
     }
   },
   "agents": {
     "trader": {
       "role": "Codex paper trader every 2 hours",
-      "lastRunMinutesAgo": 2,
+      "lastRunMinutesAgo": 4,
       "healthy": true
     },
     "researcher": {
       "role": "Codex every 5h: loss analysis, backtest, rule adoption",
       "lastRunHoursAgo": 0,
       "healthy": true,
-      "sweep": {
-        "at": "2026-11-23T17:17:43.630Z",
-        "source": "data/history 1h (1 year)",
-        "days": 364.8,
-        "rulesTested": 38,
-        "passingAllWindows": 0,
-        "regime": {
-          "coinsInUptrend": [],
-          "share": 0,
-          "state": "down",
-          "btc7dPct": -6.36,
-          "btc30dPct": -24.56
-        },
-        "best": {
-          "config": {
-            "strategy": "dip-6h",
-            "dipRsi": 30,
-            "stopAtrMultiplier": 2,
-            "rewardRisk": 2,
-            "maxHoldHours": 48
-          },
-          "unseen": {
-            "trades": 15,
-            "winRate": 0.6666666666666666,
-            "net": 466.2,
-            "profitFactor": 1.83
-          }
-        }
-      },
+      "sweep": null,
       "latestNote": {
-        "at": "2026-11-28T06:14:49.717Z",
+        "at": "2026-12-02T05:15:52.355Z",
         "tradesReviewed": 5,
         "losses": 5,
         "findings": 8,
-        "changes": 0,
-        "adopted": [],
-        "nextIdea": "Gather new frozen entry outcomes and assess after-cost expectancy, time/stop exits, target reach, drawdown and no-rebate stress under the retained rules. Preserve sample, validation, promotion and risk guards."
+        "changes": 1,
+        "adopted": [
+          {
+            "product": "AVAX-USD",
+            "approach": "wider-stop",
+            "decision": "adopt-improvement"
+          }
+        ],
+        "nextIdea": "Gather new entry-frozen forward outcomes after service recovery; evaluate net expectancy and no-rebate/double-slippage stress. Prioritize observation coverage; retain all sample, risk and promotion guards."
       }
     },
     "verifier": {
@@ -141,7 +119,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "7.1 days"
+        "value": "11.0 days"
       },
       {
         "id": "sample",
@@ -165,7 +143,7 @@
         "id": "weekly",
         "label": "Profitable in each of the last 4 weeks",
         "pass": false,
-        "value": "$-457 / $0 / $0 / $0"
+        "value": "$-322 / $-135 / $0 / $0"
       },
       {
         "id": "drawdown",
@@ -183,7 +161,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "38%"
+        "value": "2%"
       },
       {
         "id": "integrity",
@@ -200,8 +178,8 @@
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 7.26033459490648,
-    "dailyGrowth": -0.0021115964987441505,
+    "spanDays": 11.219355972221605,
+    "dailyGrowth": -0.001366978134391239,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
@@ -322,21 +300,21 @@
     {
       "id": "scout-daytrade",
       "label": "Day-trade scout: support bounce (1.5% zone), 4h hold, 1/4 risk",
-      "equity": 29421.31044247601,
+      "equity": 29546.248813653292,
       "initial": 29788.7180982152,
-      "netPnl": -302.4095915464649,
-      "profitFactor": 0.021149198779442647,
+      "netPnl": -242.469284561902,
+      "profitFactor": 0.21516625100720121,
       "maxDrawdown": 0.011075902766565674,
-      "winRate": 0.14285714285714285,
-      "avgWin": 6.5339074723657955,
+      "winRate": 0.25,
+      "avgWin": 33.237107228464374,
       "avgLoss": -51.49058316980512,
-      "closedTrades": 7,
-      "fees": 159.51545064257363,
-      "makerFills": 7,
-      "takerFills": 7,
-      "openPositions": 1,
+      "closedTrades": 8,
+      "fees": 184.5112156305355,
+      "makerFills": 8,
+      "takerFills": 8,
+      "openPositions": 0,
       "pause": "normal",
-      "drawdown": 0.010151816219462817
+      "drawdown": 0.008139634735622736
     },
     {
       "id": "scout-dip6h",
@@ -360,21 +338,21 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28915.649278443423,
+      "equity": 28660.718384815624,
       "initial": 29865.26287940766,
-      "netPnl": -787.6883134463616,
-      "profitFactor": 0.11972659982455042,
+      "netPnl": -823.1096432897461,
+      "profitFactor": 0.11587989819605764,
       "maxDrawdown": 0.03410525451752236,
-      "winRate": 0.2857142857142857,
-      "avgWin": 53.567018764665015,
-      "avgLoss": -178.96447019513832,
-      "closedTrades": 7,
-      "fees": 241.5659815060163,
-      "makerFills": 9,
-      "takerFills": 5,
-      "openPositions": 3,
+      "winRate": 0.3,
+      "avgWin": 35.96112544513417,
+      "avgLoss": -132.99900280359267,
+      "closedTrades": 10,
+      "fees": 339.7222294539595,
+      "makerFills": 12,
+      "takerFills": 8,
+      "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.03350904338303462
+      "drawdown": 0.031056308721700843
     }
   ],
   "drawdownPause": {
@@ -387,18 +365,93 @@
   },
   "verdict": "needs-attention",
   "issues": [
-    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard."
+    "No scheduled trader run has recorded a successful paper check; schedule events may have failed or skipped the two-hour guard.",
+    "No new paper entry for 108h; current rules may be too strict for this market."
   ],
   "dispatch": [],
   "independentReview": {
-    "at": "2026-11-28T06:14:49.717Z",
-    "allLedgersBalanced": true,
-    "dailyReviewAlreadyComplete": true,
-    "findings": [
-      "Current scoped research notes reviewed; no new rule adoption or support-role ledger changes.",
-      "Latest updater failed in trading step; exact log cause unverified this cycle. Publisher failed configure-pages. Known destination secret/Pages setup limits remain unresolved.",
-      "A successful local recovery does not establish GitHub cadence reliability."
+    "at": "2026-12-02T05:15:52.355Z",
+    "scope": "public-demo-only",
+    "ledgerChecks": [
+      {
+        "id": "main",
+        "ok": true,
+        "cashDifference": 3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "trend-k2",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "trend-k4",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "lab-trend",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "hourly-legacy",
+        "ok": true,
+        "cashDifference": 1.0913936421275139e-11,
+        "problems": []
+      },
+      {
+        "id": "lab-hourly",
+        "ok": true,
+        "cashDifference": 3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "scout-daytrade",
+        "ok": true,
+        "cashDifference": -3.637978807091713e-12,
+        "problems": []
+      },
+      {
+        "id": "scout-dip6h",
+        "ok": true,
+        "cashDifference": 0,
+        "problems": []
+      },
+      {
+        "id": "daytrader-range",
+        "ok": true,
+        "cashDifference": -3.637978807091713e-12,
+        "problems": []
+      }
     ],
-    "nextWork": "At the next manager deadline reconcile all ledgers, inspect fresh research and workflow events, and verify daily-review freshness without duplicating it."
+    "adoptionGuardsChecked": true,
+    "noChallengerPromotion": true,
+    "executionGapHours": 94.9802386111111,
+    "feeAssumption": {
+      "liquidity": "taker",
+      "rate": 0.003,
+      "gross": 0.003,
+      "tier": "Advanced 2",
+      "observedAt": "2026-11-21T16:30:00Z",
+      "checkedAt": 1796188552.356,
+      "source": "Coinbase MCP saved snapshot",
+      "liveTierChecked": false,
+      "snapshotAgeSeconds": 909952.3559999466,
+      "stale": true,
+      "rebatePending": 0,
+      "rebateCredited": 0.00075,
+      "rebateStatus": "Simulated USDC credit; Premium eligibility user-confirmed"
+    },
+    "blockers": [
+      "Latest scheduled updater 46810841046 failed; failed-step logs confirm PAPER_STATE_KEY unavailable.",
+      "Latest learning 46811685571 failed its collect/research/save step; exact cause not inspected this cycle.",
+      "Latest publisher 46115755732 failed actions/configure-pages@v5. Existing settings permission limitation remains unresolved.",
+      "Codex messages accumulated without successful receipt advancement; exact delivery/execution cause unverified. No guarantee of scheduler reliability."
+    ],
+    "nextWork": "Reconcile next observed checks and new closed outcomes; do not attribute missing execution to strategy quality. Owner must resolve destination Actions secret and Pages settings through authorized settings access."
   }
 }

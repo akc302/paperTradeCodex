@@ -14,61 +14,61 @@
   "horizonHours": 4,
   "label": "Future four-hour close exceeds modeled round-trip taker costs plus 0.1% slippage buffer",
   "feeRate": 0.006,
-  "splitTime": 1794837600,
-  "trainSamples": 4899,
-  "holdoutSamples": 2168,
-  "latestTrainingLabel": 1794834000,
-  "earliestHoldoutFeature": 1794837600,
+  "splitTime": 1795089600,
+  "trainSamples": 5459,
+  "holdoutSamples": 2408,
+  "latestTrainingLabel": 1795086000,
+  "earliestHoldoutFeature": 1795089600,
   "weights": [
-    -1.69381606550534,
-    -0.0008365210150799266,
-    -0.05598304375670823,
-    -0.03911169102645759,
-    -0.539491775036129,
-    0.029350461280276012,
-    -0.26924737431251994
+    -1.6615131643566659,
+    -0.011741735497928264,
+    -0.0642861890214774,
+    -0.03730251396585121,
+    -0.545236253254118,
+    0.009675551365460446,
+    -0.27590902742156126
   ],
   "holdout": {
-    "brier": 0.12499261851785222,
-    "baselineBrier": 0.1283545183196496,
-    "accuracy": 0.8551660516605166,
+    "brier": 0.12481856357222033,
+    "baselineBrier": 0.12788010966044625,
+    "accuracy": 0.8550664451827242,
     "beatsConstantBaseline": true
   },
   "predictions": {
     "BTC-USD": {
-      "time": 1795824000,
-      "probability": 0.12273757230786615
+      "time": 1796184000,
+      "probability": 0.1300722799044343
     },
     "ETH-USD": {
-      "time": 1795824000,
-      "probability": 0.12020495231565599
+      "time": 1796184000,
+      "probability": 0.12497853011017501
     },
     "SOL-USD": {
-      "time": 1795824000,
-      "probability": 0.11854014600050922
+      "time": 1796184000,
+      "probability": 0.12792830022006396
     },
     "XRP-USD": {
-      "time": 1795824000,
-      "probability": 0.12027384494806373
+      "time": 1796184000,
+      "probability": 0.13129888912201934
     },
     "ADA-USD": {
-      "time": 1795824000,
-      "probability": 0.11892090006288386
+      "time": 1796184000,
+      "probability": 0.12383510193110922
     },
     "DOGE-USD": {
-      "time": 1795824000,
-      "probability": 0.11682429675749051
+      "time": 1796184000,
+      "probability": 0.12468097582265847
     },
     "LINK-USD": {
-      "time": 1795824000,
-      "probability": 0.11046681285500846
+      "time": 1796184000,
+      "probability": 0.12568059094906742
     },
     "AVAX-USD": {
-      "time": 1795824000,
-      "probability": 0.12182327699847958
+      "time": 1796184000,
+      "probability": 0.12831163354176187
     }
   },
   "warning": "Historical candle labels, not real wins. Overlapping samples and market changes limit validity. Shadow-only; does not control trades or promise profits.",
-  "trainedOnDate": "2026-11-28",
-  "updatedAt": "2026-11-28T01:13:42.637Z"
+  "trainedOnDate": "2026-12-02",
+  "updatedAt": "2026-12-02T05:13:25.746Z"
 }

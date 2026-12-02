@@ -3,76 +3,71 @@
   "repository": "akc302/paperTradeCodex",
   "roles": {
     "verifier": {
-      "completedAt": "2026-11-28T06:13:52.195Z",
-      "nextDueAt": "2026-11-28T07:00:00.000Z",
+      "completedAt": "2026-12-02T05:13:01.138Z",
+      "nextDueAt": "2026-12-02T06:00:00.000Z",
       "status": "healthy",
       "intervalHours": 1,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 07:00 UTC inspect actual runs and receipt, and perform due supervisor review. Recovery only beyond 135 minutes stale with no active trader."
+      "nextWork": "At 2026-12-02T06:00:00.000Z: Inspect actual destination workflow events and receipt freshness; confirm no active trader before any recovery beyond 135 minutes. Escalate continuing missing-secret and Pages failures."
     },
     "researcher": {
-      "completedAt": "2026-11-28T06:14:15.879Z",
-      "nextDueAt": "2026-11-28T08:00:00.000Z",
+      "completedAt": "2026-12-02T05:13:25.643Z",
+      "nextDueAt": "2026-12-02T07:00:00.000Z",
       "status": "completed",
       "intervalHours": 5,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 08:00 UTC review new entry-frozen outcomes, after-cost expectancy and validation/stress evidence; preserve risk and promotion guards."
+      "nextWork": "At 2026-12-02T07:00:00.000Z: Collect entry-frozen forward outcomes under adopted rules; compare after-cost wins/losses and stress results. Avoid new fits before due time; no profitability claim from relative improvement."
     },
     "manager": {
-      "completedAt": "2026-11-28T06:14:18.694Z",
-      "nextDueAt": "2026-11-28T11:00:00.000Z",
+      "completedAt": "2026-12-02T05:15:37.172Z",
+      "nextDueAt": "2026-12-02T11:00:00.000Z",
       "status": "completed",
       "intervalHours": 6,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 11:00 UTC reconcile main/challenger ledgers, current research and stalled setup; avoid repeating the completed daily review."
+      "nextWork": "At 2026-12-02T11:00:00.000Z: Reconcile main and challenger journals, verify daily review once per UTC date, and track unresolved delivery gap and destination setup permissions."
     },
     "supervisor": {
-      "completedAt": "2026-11-28T01:15:37.577Z",
-      "nextDueAt": "2026-11-28T07:00:00.000Z",
+      "completedAt": "2026-12-02T05:15:40.317Z",
+      "nextDueAt": "2026-12-02T07:00:00.000Z",
       "status": "completed",
       "intervalHours": 8,
       "scheduleBasis": "UTC-hour deadlines; missed cycles are not replayed",
-      "nextWork": "At 07:00 UTC independently audit costs, privacy, sample/validation claims, missing observations and unresolved workflow/setup failures."
+      "nextWork": "At 2026-12-02T07:00:00.000Z: Independently audit observation coverage, adopted-rule claims, modeled costs/rebates, private publication boundaries and unresolved secret/Pages blockers."
     }
   },
   "verification": {
-    "checkedAt": "2026-11-28T06:13:52.137Z",
+    "checkedAt": "2026-12-02T05:13:01.079Z",
     "ok": true,
     "errors": [],
     "scope": "repository files; published site must be checked separately",
     "workflowEvidence": {
-      "checkedAt": "2026-11-28T06:14:49.717Z",
+      "checkedAt": "2026-12-02T05:15:52.355Z",
       "activeUpdater": false,
       "latestUpdater": {
-        "runId": 46106716105,
-        "event": "workflow_dispatch",
-        "conclusion": "failure",
-        "failedStep": "Trade, record timer evidence, and save",
-        "exactCause": "Not verified from job logs this cycle"
-      },
-      "latestScheduledUpdater": {
-        "runId": 46082784267,
+        "runId": 46810841046,
         "event": "schedule",
-        "conclusion": "failure"
+        "conclusion": "failure",
+        "createdAt": "2026-12-02T04:34:31Z",
+        "exactCause": "PAPER_STATE_KEY unavailable, confirmed in failed-step logs"
       },
       "latestLearning": {
-        "runId": 46083142898,
+        "runId": 46811685571,
         "event": "schedule",
         "conclusion": "failure"
       },
       "latestPublisher": {
-        "runId": 46096682166,
+        "runId": 46115755732,
         "event": "push",
         "conclusion": "failure",
         "failedStep": "actions/configure-pages@v5"
       },
       "recovery": {
-        "at": "2026-11-28T06:13:09.151Z",
+        "at": "2026-12-02T05:11:58.010Z",
         "event": "codex-recovery",
-        "reason": "Receipt approximately 300 minutes old; no active updater"
+        "priorGapHours": 94.9802386111111
       },
-      "note": "One guarded recovery only. Missed cycles were not replayed. Previously confirmed secret/Pages limitations remain unresolved."
+      "note": "One guarded recovery; all currently due roles run once. Missed cycles not replayed. Requests are not proof of execution."
     },
-    "nextWork": "At 07:00 UTC inspect actual runs and receipt, and perform due supervisor review. Recovery only beyond 135 minutes stale with no active trader."
+    "nextWork": "At 2026-12-02T06:00:00.000Z: Inspect actual destination workflow events and receipt freshness; confirm no active trader before any recovery beyond 135 minutes. Escalate continuing missing-secret and Pages failures."
   }
 }

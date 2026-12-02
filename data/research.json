@@ -1,68 +1,32 @@
 {
   "version": 1,
-  "reviewDate": "2026-11-28",
-  "reviewedAt": "2026-11-28T01:13:42.637Z",
+  "reviewDate": "2026-12-02",
+  "reviewedAt": "2026-12-02T05:13:25.746Z",
   "cadence": "once daily",
   "executionCoverage": {
-    "hoursObserved": 24,
+    "hoursObserved": 19,
     "complete": false,
     "note": "Missing or sparse execution checks must not be mistaken for a profitable or losing strategy."
   },
   "outcomes": {
-    "periodStart": "2026-11-27T00:00:00.000Z",
-    "periodEnd": "2026-11-28T00:00:00.000Z",
-    "closedTrades": 1,
+    "periodStart": "2026-12-01T00:00:00.000Z",
+    "periodEnd": "2026-12-02T00:00:00.000Z",
+    "closedTrades": 0,
     "wins": 0,
-    "losses": 1,
+    "losses": 0,
     "flats": 0,
-    "winRate": 0,
-    "netPnl": -173.53563262487688,
-    "grossFees": 33.183176518445805,
-    "rebatesCredited": 8.295794129611451,
+    "winRate": null,
+    "netPnl": 0,
+    "grossFees": 0,
+    "rebatesCredited": 0,
     "pendingRebates": 0,
-    "expectancy": -173.53563262487688,
-    "profitFactor": 0,
-    "maxDrawdown": 0.014561482185650237,
-    "byMarket": {
-      "SOL-USD": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "netPnl": -173.53563262487688,
-        "grossFees": 33.183176518445805,
-        "rebatesCredited": 8.295794129611451
-      }
-    },
-    "bySetup": {
-      "aggressive-exploration": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "netPnl": -173.53563262487688,
-        "grossFees": 33.183176518445805,
-        "rebatesCredited": 8.295794129611451
-      }
-    },
-    "byExit": {
-      "quote-stop": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "netPnl": -173.53563262487688,
-        "grossFees": 33.183176518445805,
-        "rebatesCredited": 8.295794129611451
-      }
-    },
-    "byPattern": {
-      "confirmed": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "netPnl": -173.53563262487688,
-        "grossFees": 33.183176518445805,
-        "rebatesCredited": 8.295794129611451
-      }
-    },
+    "expectancy": null,
+    "profitFactor": null,
+    "maxDrawdown": 0,
+    "byMarket": {},
+    "bySetup": {},
+    "byExit": {},
+    "byPattern": {},
     "note": "Completed simulated trade outcomes after modeled costs. Virtual snapshot rebalances excluded. Null ratios mean insufficient denominator, not an infinite edge."
   },
   "patternResearch": {
@@ -70,65 +34,65 @@
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 916,
+      "asOf": 1796187600,
+      "candles": 1016,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.2374241120920718,
+        "volumeRatio": 0.4025376440093046,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 61694.35,
-          "ma20": 60579.9985
+          "closingHigh20": 61230.6,
+          "ma20": 60430.073
         },
-        "rsi": 42.163254841664916,
-        "previousRsi": 42.545965532164324
+        "rsi": 53.20738167365459,
+        "previousRsi": 48.04662328300324
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.09169241531477128,
-          "netPnl": -916.9241531477128,
-          "drawdown": 0.09169241531477128,
-          "closedTrades": 31,
-          "winRate": 0.1935483870967742,
-          "totalFees": 438.60404181474706
+          "returnPct": -0.09795374146311697,
+          "netPnl": -979.5374146311697,
+          "drawdown": 0.10345329171577869,
+          "closedTrades": 35,
+          "winRate": 0.2,
+          "totalFees": 493.1675556249781
         },
         "filtered": {
-          "returnPct": -0.04965111342168275,
-          "netPnl": -496.5111342168275,
-          "drawdown": 0.04965111342168275,
-          "closedTrades": 20,
-          "winRate": 0.2,
-          "totalFees": 287.540595957881
+          "returnPct": -0.058384204685790246,
+          "netPnl": -583.8420468579025,
+          "drawdown": 0.0641012949491429,
+          "closedTrades": 23,
+          "winRate": 0.21739130434782608,
+          "totalFees": 329.85081860148506
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.027735197706181863,
-          "netPnl": -277.3519770618186,
-          "drawdown": 0.030288291341987558,
-          "closedTrades": 12,
-          "winRate": 0.16666666666666666,
-          "totalFees": 172.54108115050695
+          "returnPct": -0.041498712974025694,
+          "netPnl": -414.98712974025693,
+          "drawdown": 0.042599084816677714,
+          "closedTrades": 16,
+          "winRate": 0.25,
+          "totalFees": 229.12186755088078
         },
         "filtered": {
-          "returnPct": -0.020741090722358423,
-          "netPnl": -207.41090722358422,
-          "drawdown": 0.025774822386204845,
-          "closedTrades": 8,
-          "winRate": 0.25,
-          "totalFees": 117.71340693284593
+          "returnPct": -0.02278272315922932,
+          "netPnl": -227.82723159229317,
+          "drawdown": 0.02572431517143922,
+          "closedTrades": 9,
+          "winRate": 0.2222222222222222,
+          "totalFees": 133.1090735050119
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -137,71 +101,71 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "ETH-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 916,
+      "asOf": 1796187600,
+      "candles": 1016,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.23853149484710515,
+        "volumeRatio": 0.7788529573259286,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 1739.44,
-          "ma20": 1692.8245
+          "closingHigh20": 1714.9,
+          "ma20": 1684.3934999999997
         },
-        "rsi": 36.771539955697854,
-        "previousRsi": 37.15463074685292
+        "rsi": 50.89435916268633,
+        "previousRsi": 45.06810618463276
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.11517635409018549,
-          "netPnl": -1151.7635409018549,
-          "drawdown": 0.11521258448865472,
-          "closedTrades": 34,
-          "winRate": 0.20588235294117646,
-          "totalFees": 475.97627405932116
+          "returnPct": -0.11235296158237597,
+          "netPnl": -1123.5296158237597,
+          "drawdown": 0.11843780457809105,
+          "closedTrades": 36,
+          "winRate": 0.2222222222222222,
+          "totalFees": 503.07627296477915
         },
         "filtered": {
-          "returnPct": -0.054434763971408395,
-          "netPnl": -544.3476397140839,
-          "drawdown": 0.054434763971408395,
-          "closedTrades": 16,
-          "winRate": 0.0625,
-          "totalFees": 228.89610390228324
+          "returnPct": -0.06557858876152131,
+          "netPnl": -655.7858876152131,
+          "drawdown": 0.07190973105800658,
+          "closedTrades": 19,
+          "winRate": 0.10526315789473684,
+          "totalFees": 270.74257763088997
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.03910352503716749,
-          "netPnl": -391.0352503716749,
-          "drawdown": 0.04583533548658639,
-          "closedTrades": 14,
-          "winRate": 0.35714285714285715,
-          "totalFees": 201.55707806491841
+          "returnPct": -0.04842000076314653,
+          "netPnl": -484.20000763146527,
+          "drawdown": 0.05389190525744607,
+          "closedTrades": 17,
+          "winRate": 0.35294117647058826,
+          "totalFees": 241.7015083597771
         },
         "filtered": {
-          "returnPct": -0.011587141780940328,
-          "netPnl": -115.87141780940328,
-          "drawdown": 0.01960711982754856,
+          "returnPct": -0.0016355098231255398,
+          "netPnl": -16.355098231255397,
+          "drawdown": 0.013222655689542737,
           "closedTrades": 7,
-          "winRate": 0.2857142857142857,
-          "totalFees": 99.82552743610914
+          "winRate": 0.42857142857142855,
+          "totalFees": 101.07865534665612
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -210,71 +174,71 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "SOL-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 916,
+      "asOf": 1796187600,
+      "candles": 1016,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.5133961408858493,
+        "volumeRatio": 0.6917565882313196,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 73.5,
-          "ma20": 72.39349999999999
+          "closingHigh20": 73.87,
+          "ma20": 73.07900000000001
         },
-        "rsi": 47.59231453058509,
-        "previousRsi": 46.812794544420825
+        "rsi": 51.99565978635839,
+        "previousRsi": 47.45118770163236
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.1727007654654659,
-          "netPnl": -1727.0076546546588,
-          "drawdown": 0.17453369000357125,
-          "closedTrades": 98,
-          "winRate": 0.10204081632653061,
-          "totalFees": 1338.8614388728329
+          "returnPct": -0.16555750150602616,
+          "netPnl": -1655.5750150602616,
+          "drawdown": 0.17187878750425153,
+          "closedTrades": 110,
+          "winRate": 0.14545454545454545,
+          "totalFees": 1490.8759255285129
         },
         "filtered": {
-          "returnPct": -0.062288853122737416,
-          "netPnl": -622.8885312273742,
-          "drawdown": 0.06350645979639925,
-          "closedTrades": 34,
-          "winRate": 0.11764705882352941,
-          "totalFees": 490.2405725943811
+          "returnPct": -0.0633278125452227,
+          "netPnl": -633.278125452227,
+          "drawdown": 0.07163493877182012,
+          "closedTrades": 39,
+          "winRate": 0.15384615384615385,
+          "totalFees": 560.6600805089876
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.04735065309979927,
-          "netPnl": -473.50653099799274,
-          "drawdown": 0.05469640372154598,
-          "closedTrades": 44,
-          "winRate": 0.2727272727272727,
-          "totalFees": 644.1345738286545
+          "returnPct": -0.07387803844184128,
+          "netPnl": -738.7803844184127,
+          "drawdown": 0.07419976689158102,
+          "closedTrades": 50,
+          "winRate": 0.22,
+          "totalFees": 713.399070776263
         },
         "filtered": {
-          "returnPct": -0.02421327633377332,
-          "netPnl": -242.1327633377332,
-          "drawdown": 0.028293274318284965,
-          "closedTrades": 15,
-          "winRate": 0.3333333333333333,
-          "totalFees": 220.43393326162112
+          "returnPct": -0.021490842599391543,
+          "netPnl": -214.90842599391544,
+          "drawdown": 0.02185797356653693,
+          "closedTrades": 17,
+          "winRate": 0.35294117647058826,
+          "totalFees": 251.38577678449
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -283,71 +247,71 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "XRP-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 915,
+      "asOf": 1796187600,
+      "candles": 1015,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.2868551851451982,
+        "volumeRatio": 0.3688957632612363,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 0.9797,
-          "ma20": 0.95945
+          "closingHigh20": 0.9603,
+          "ma20": 0.9522600000000001
         },
-        "rsi": 45.60810169961605,
-        "previousRsi": 44.814150604977186
+        "rsi": 50.61253040528581,
+        "previousRsi": 47.848879941221256
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.12755605523347202,
-          "netPnl": -1275.5605523347203,
-          "drawdown": 0.13625410173637612,
-          "closedTrades": 49,
-          "winRate": 0.22448979591836735,
-          "totalFees": 677.8972751877451
+          "returnPct": -0.10984505698178455,
+          "netPnl": -1098.4505698178455,
+          "drawdown": 0.12284237633148587,
+          "closedTrades": 50,
+          "winRate": 0.26,
+          "totalFees": 690.0239557282994
         },
         "filtered": {
-          "returnPct": -0.06798378020232049,
-          "netPnl": -679.8378020232049,
-          "drawdown": 0.0820072410280082,
-          "closedTrades": 29,
-          "winRate": 0.20689655172413793,
-          "totalFees": 414.28535978363334
+          "returnPct": -0.06382578644254809,
+          "netPnl": -638.2578644254809,
+          "drawdown": 0.08121696106730028,
+          "closedTrades": 33,
+          "winRate": 0.24242424242424243,
+          "totalFees": 467.0322147647745
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.0395023793971337,
-          "netPnl": -395.023793971337,
-          "drawdown": 0.06386307872872689,
-          "closedTrades": 21,
-          "winRate": 0.3333333333333333,
-          "totalFees": 296.1045415763959
+          "returnPct": -0.05112995480134523,
+          "netPnl": -511.2995480134523,
+          "drawdown": 0.05727371855943761,
+          "closedTrades": 24,
+          "winRate": 0.2916666666666667,
+          "totalFees": 334.11517890655955
         },
         "filtered": {
-          "returnPct": -0.015442383046053873,
-          "netPnl": -154.42383046053874,
-          "drawdown": 0.027620708412335902,
-          "closedTrades": 14,
-          "winRate": 0.35714285714285715,
-          "totalFees": 195.66055141794413
+          "returnPct": -0.02535632943357359,
+          "netPnl": -253.56329433573592,
+          "drawdown": 0.027524089238918702,
+          "closedTrades": 15,
+          "winRate": 0.4,
+          "totalFees": 212.97346370658065
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -356,71 +320,71 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "ADA-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 915,
+      "asOf": 1796187600,
+      "candles": 1015,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.35395946078394425,
+        "volumeRatio": 0.7724154937847215,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 0.15302,
-          "ma20": 0.15039749999999993
+          "closingHigh20": 0.15166,
+          "ma20": 0.14967099999999997
         },
-        "rsi": 42.06652727722353,
-        "previousRsi": 42.6297330389983
+        "rsi": 50.878259466268695,
+        "previousRsi": 46.91787934167401
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.17617158346853884,
-          "netPnl": -1761.7158346853885,
-          "drawdown": 0.1772186246129115,
-          "closedTrades": 96,
-          "winRate": 0.22916666666666666,
-          "totalFees": 1306.071680754766
+          "returnPct": -0.18452981327075285,
+          "netPnl": -1845.2981327075286,
+          "drawdown": 0.1869652010931124,
+          "closedTrades": 108,
+          "winRate": 0.2222222222222222,
+          "totalFees": 1453.085866019811
         },
         "filtered": {
-          "returnPct": -0.06522693393296249,
-          "netPnl": -652.2693393296249,
-          "drawdown": 0.06597903083534633,
-          "closedTrades": 31,
-          "winRate": 0.1935483870967742,
-          "totalFees": 444.41044648007204
+          "returnPct": -0.07567125538660094,
+          "netPnl": -756.7125538660093,
+          "drawdown": 0.07641494902823846,
+          "closedTrades": 39,
+          "winRate": 0.23076923076923078,
+          "totalFees": 555.7587033671764
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.04455410400041983,
-          "netPnl": -445.5410400041983,
-          "drawdown": 0.054645174597617446,
-          "closedTrades": 44,
-          "winRate": 0.36363636363636365,
-          "totalFees": 637.558976047588
+          "returnPct": -0.052200541435925514,
+          "netPnl": -522.0054143592552,
+          "drawdown": 0.05404720643819589,
+          "closedTrades": 50,
+          "winRate": 0.34,
+          "totalFees": 722.470820138324
         },
         "filtered": {
-          "returnPct": -0.028767735412986984,
-          "netPnl": -287.67735412986985,
-          "drawdown": 0.030999664949423036,
-          "closedTrades": 20,
-          "winRate": 0.4,
-          "totalFees": 294.59455448124896
+          "returnPct": -0.02706849672174103,
+          "netPnl": -270.6849672174103,
+          "drawdown": 0.028964128271723396,
+          "closedTrades": 22,
+          "winRate": 0.36363636363636365,
+          "totalFees": 325.39457628984104
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -429,71 +393,73 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "DOGE-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 915,
+      "asOf": 1796187600,
+      "candles": 1015,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
-        "confirmed": false,
-        "matches": [],
+        "confirmed": true,
+        "matches": [
+          "ma20-reclaim"
+        ],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.20537080170109132,
-        "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+        "volumeRatio": 0.32433012452657156,
+        "reason": "Completed hourly candle matches an explicit entry rule.",
         "levels": {
-          "closingHigh20": 0.05894,
-          "ma20": 0.05793
+          "closingHigh20": 0.05948,
+          "ma20": 0.059017999999999994
         },
-        "rsi": 52.94087000003543,
-        "previousRsi": 52.29091455893173
+        "rsi": 54.344962354046224,
+        "previousRsi": 49.91894160588404
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.12099658556761352,
-          "netPnl": -1209.965855676135,
-          "drawdown": 0.12110699258234581,
-          "closedTrades": 41,
-          "winRate": 0.17073170731707318,
-          "totalFees": 570.695434152996
+          "returnPct": -0.12717916131973434,
+          "netPnl": -1271.7916131973434,
+          "drawdown": 0.13216938262679287,
+          "closedTrades": 46,
+          "winRate": 0.21739130434782608,
+          "totalFees": 635.8231491967623
         },
         "filtered": {
-          "returnPct": -0.06155962787146309,
-          "netPnl": -615.5962787146309,
-          "drawdown": 0.06265731872681443,
-          "closedTrades": 21,
-          "winRate": 0.23809523809523808,
-          "totalFees": 301.24550992467385
+          "returnPct": -0.07259515371593771,
+          "netPnl": -725.951537159377,
+          "drawdown": 0.0739763470867003,
+          "closedTrades": 23,
+          "winRate": 0.17391304347826086,
+          "totalFees": 327.97668654645184
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.03570214657819434,
-          "netPnl": -357.02146578194333,
-          "drawdown": 0.051105609664346414,
-          "closedTrades": 19,
-          "winRate": 0.3157894736842105,
-          "totalFees": 268.6041838412827
+          "returnPct": -0.031913056798539036,
+          "netPnl": -319.13056798539037,
+          "drawdown": 0.04480297123121854,
+          "closedTrades": 21,
+          "winRate": 0.3333333333333333,
+          "totalFees": 294.3202531901484
         },
         "filtered": {
-          "returnPct": -0.01479080595145424,
-          "netPnl": -147.9080595145424,
-          "drawdown": 0.031390335934814904,
-          "closedTrades": 9,
-          "winRate": 0.3333333333333333,
-          "totalFees": 128.4919327022027
+          "returnPct": -0.00859566351726644,
+          "netPnl": -85.95663517266439,
+          "drawdown": 0.02304548458686242,
+          "closedTrades": 11,
+          "winRate": 0.36363636363636365,
+          "totalFees": 160.36782375599034
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -502,71 +468,73 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "LINK-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 915,
+      "asOf": 1796187600,
+      "candles": 1015,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
-        "confirmed": false,
-        "matches": [],
+        "confirmed": true,
+        "matches": [
+          "oversold-bounce"
+        ],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.2409007050159457,
-        "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+        "volumeRatio": 0.41378664528310727,
+        "reason": "Completed hourly candle matches an explicit entry rule.",
         "levels": {
-          "closingHigh20": 9.678,
-          "ma20": 9.43725
+          "closingHigh20": 9.34,
+          "ma20": 9.091249999999999
         },
-        "rsi": 51.39209301455461,
-        "previousRsi": 51.2608285205612
+        "rsi": 38.53055855116232,
+        "previousRsi": 29.163096622788572
       },
       "status": "promising-shadow",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.06656151339460557,
-          "netPnl": -665.6151339460557,
-          "drawdown": 0.06689054900553237,
-          "closedTrades": 41,
-          "winRate": 0.14634146341463414,
-          "totalFees": 593.6030419330829
+          "returnPct": -0.06400290266349257,
+          "netPnl": -640.0290266349257,
+          "drawdown": 0.0663162828985498,
+          "closedTrades": 45,
+          "winRate": 0.2,
+          "totalFees": 649.8921182547266
         },
         "filtered": {
-          "returnPct": -0.013538721710012396,
-          "netPnl": -135.38721710012396,
-          "drawdown": 0.013538721710012396,
-          "closedTrades": 18,
-          "winRate": 0.2222222222222222,
-          "totalFees": 267.57217363363907
+          "returnPct": -0.01749884303126819,
+          "netPnl": -174.98843031268188,
+          "drawdown": 0.021752590708941883,
+          "closedTrades": 21,
+          "winRate": 0.23809523809523808,
+          "totalFees": 312.7768436879758
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.019122294644211797,
-          "netPnl": -191.22294644211797,
-          "drawdown": 0.02299018926361216,
-          "closedTrades": 16,
+          "returnPct": -0.019874897159858847,
+          "netPnl": -198.74897159858847,
+          "drawdown": 0.02281141293820251,
+          "closedTrades": 20,
           "winRate": 0.25,
-          "totalFees": 237.22794490575492
+          "totalFees": 297.3032179973655
         },
         "filtered": {
-          "returnPct": 0.0014974043199646985,
-          "netPnl": 14.974043199646985,
-          "drawdown": 0.006363777533383729,
-          "closedTrades": 6,
-          "winRate": 0.6666666666666666,
-          "totalFees": 90.00610865630232
+          "returnPct": 0.008422550892928666,
+          "netPnl": 84.22550892928666,
+          "drawdown": 0.007378853851174391,
+          "closedTrades": 8,
+          "winRate": 0.625,
+          "totalFees": 120.86672160529504
         }
       },
       "reason": "Fixed filter improved training and later holdout net returns with no higher drawdown; still requires forward paper evidence.",
@@ -575,71 +543,71 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     },
     "AVAX-USD": {
       "version": 1,
       "mode": "shadow",
       "timeframe": "1h",
-      "asOf": 1795827600,
-      "candles": 915,
+      "asOf": 1796187600,
+      "candles": 1015,
       "confirmation": {
         "version": 1,
         "timeframe": "1h",
-        "asOf": 1795827600,
+        "asOf": 1796187600,
         "mode": "observe",
         "confirmed": false,
         "matches": [],
         "context": [],
         "status": "evaluated",
-        "volumeRatio": 0.40042398474179103,
+        "volumeRatio": 0.4586333101843238,
         "reason": "No completed-candle entry confirmation; context alone is insufficient.",
         "levels": {
-          "closingHigh20": 6.799,
-          "ma20": 6.6873499999999995
+          "closingHigh20": 6.654,
+          "ma20": 6.5618
         },
-        "rsi": 43.89805895797089,
-        "previousRsi": 44.00999406950889
+        "rsi": 43.390402247110266,
+        "previousRsi": 40.25688822510587
       },
       "status": "no-demonstrated-edge",
       "recommendation": "Observe only; keep the current entry rules.",
       "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
       "training": {
         "baseline": {
-          "returnPct": -0.14831524481222513,
-          "netPnl": -1483.1524481222514,
-          "drawdown": 0.14832701295513542,
-          "closedTrades": 89,
-          "winRate": 0.2808988764044944,
-          "totalFees": 1214.3120001581133
+          "returnPct": -0.19300095921986996,
+          "netPnl": -1930.0095921986995,
+          "drawdown": 0.1933474665434427,
+          "closedTrades": 111,
+          "winRate": 0.26126126126126126,
+          "totalFees": 1466.7454684215695
         },
         "filtered": {
-          "returnPct": -0.04086532386493418,
-          "netPnl": -408.6532386493418,
-          "drawdown": 0.04264338208873105,
-          "closedTrades": 27,
-          "winRate": 0.2962962962962963,
-          "totalFees": 393.4652794663832
+          "returnPct": -0.0540091191507352,
+          "netPnl": -540.091191507352,
+          "drawdown": 0.0540091191507352,
+          "closedTrades": 30,
+          "winRate": 0.23333333333333334,
+          "totalFees": 435.57626273202914
         }
       },
       "holdout": {
-        "start": 1794837600,
-        "end": 1795827600,
+        "start": 1795089600,
+        "end": 1796187600,
         "baseline": {
-          "returnPct": -0.047868162282022786,
-          "netPnl": -478.68162282022786,
-          "drawdown": 0.052824516155805204,
-          "closedTrades": 42,
-          "winRate": 0.2619047619047619,
-          "totalFees": 610.0727068912297
+          "returnPct": -0.07488058908657258,
+          "netPnl": -748.8058908657258,
+          "drawdown": 0.07556323718041486,
+          "closedTrades": 50,
+          "winRate": 0.2,
+          "totalFees": 714.4155631439518
         },
         "filtered": {
-          "returnPct": -0.02505207239205738,
-          "netPnl": -250.5207239205738,
-          "drawdown": 0.02777313551268926,
-          "closedTrades": 16,
-          "winRate": 0.3125,
-          "totalFees": 231.016800236146
+          "returnPct": -0.010764063243932104,
+          "netPnl": -107.64063243932105,
+          "drawdown": 0.018714577914845744,
+          "closedTrades": 19,
+          "winRate": 0.42105263157894735,
+          "totalFees": 278.71290428373624
         }
       },
       "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
@@ -648,7 +616,7 @@
         "costs": "existing account fee, rebate and slippage configuration",
         "risk": "identical risk caps and targets in both arms"
       },
-      "splitTime": 1794837600
+      "splitTime": 1795089600
     }
   },
   "tradeModel": {
@@ -716,6 +684,692 @@
     "Historical validation does not guarantee future profit."
   ],
   "history": [
+    {
+      "version": 1,
+      "reviewDate": "2026-12-02",
+      "reviewedAt": "2026-12-02T05:13:25.746Z",
+      "cadence": "once daily",
+      "executionCoverage": {
+        "hoursObserved": 19,
+        "complete": false,
+        "note": "Missing or sparse execution checks must not be mistaken for a profitable or losing strategy."
+      },
+      "outcomes": {
+        "periodStart": "2026-12-01T00:00:00.000Z",
+        "periodEnd": "2026-12-02T00:00:00.000Z",
+        "closedTrades": 0,
+        "wins": 0,
+        "losses": 0,
+        "flats": 0,
+        "winRate": null,
+        "netPnl": 0,
+        "grossFees": 0,
+        "rebatesCredited": 0,
+        "pendingRebates": 0,
+        "expectancy": null,
+        "profitFactor": null,
+        "maxDrawdown": 0,
+        "byMarket": {},
+        "bySetup": {},
+        "byExit": {},
+        "byPattern": {},
+        "note": "Completed simulated trade outcomes after modeled costs. Virtual snapshot rebalances excluded. Null ratios mean insufficient denominator, not an infinite edge."
+      },
+      "patternResearch": {
+        "BTC-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1016,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.4025376440093046,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 61230.6,
+              "ma20": 60430.073
+            },
+            "rsi": 53.20738167365459,
+            "previousRsi": 48.04662328300324
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.09795374146311697,
+              "netPnl": -979.5374146311697,
+              "drawdown": 0.10345329171577869,
+              "closedTrades": 35,
+              "winRate": 0.2,
+              "totalFees": 493.1675556249781
+            },
+            "filtered": {
+              "returnPct": -0.058384204685790246,
+              "netPnl": -583.8420468579025,
+              "drawdown": 0.0641012949491429,
+              "closedTrades": 23,
+              "winRate": 0.21739130434782608,
+              "totalFees": 329.85081860148506
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.041498712974025694,
+              "netPnl": -414.98712974025693,
+              "drawdown": 0.042599084816677714,
+              "closedTrades": 16,
+              "winRate": 0.25,
+              "totalFees": 229.12186755088078
+            },
+            "filtered": {
+              "returnPct": -0.02278272315922932,
+              "netPnl": -227.82723159229317,
+              "drawdown": 0.02572431517143922,
+              "closedTrades": 9,
+              "winRate": 0.2222222222222222,
+              "totalFees": 133.1090735050119
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "ETH-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1016,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.7788529573259286,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 1714.9,
+              "ma20": 1684.3934999999997
+            },
+            "rsi": 50.89435916268633,
+            "previousRsi": 45.06810618463276
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.11235296158237597,
+              "netPnl": -1123.5296158237597,
+              "drawdown": 0.11843780457809105,
+              "closedTrades": 36,
+              "winRate": 0.2222222222222222,
+              "totalFees": 503.07627296477915
+            },
+            "filtered": {
+              "returnPct": -0.06557858876152131,
+              "netPnl": -655.7858876152131,
+              "drawdown": 0.07190973105800658,
+              "closedTrades": 19,
+              "winRate": 0.10526315789473684,
+              "totalFees": 270.74257763088997
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.04842000076314653,
+              "netPnl": -484.20000763146527,
+              "drawdown": 0.05389190525744607,
+              "closedTrades": 17,
+              "winRate": 0.35294117647058826,
+              "totalFees": 241.7015083597771
+            },
+            "filtered": {
+              "returnPct": -0.0016355098231255398,
+              "netPnl": -16.355098231255397,
+              "drawdown": 0.013222655689542737,
+              "closedTrades": 7,
+              "winRate": 0.42857142857142855,
+              "totalFees": 101.07865534665612
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "SOL-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1016,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.6917565882313196,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 73.87,
+              "ma20": 73.07900000000001
+            },
+            "rsi": 51.99565978635839,
+            "previousRsi": 47.45118770163236
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.16555750150602616,
+              "netPnl": -1655.5750150602616,
+              "drawdown": 0.17187878750425153,
+              "closedTrades": 110,
+              "winRate": 0.14545454545454545,
+              "totalFees": 1490.8759255285129
+            },
+            "filtered": {
+              "returnPct": -0.0633278125452227,
+              "netPnl": -633.278125452227,
+              "drawdown": 0.07163493877182012,
+              "closedTrades": 39,
+              "winRate": 0.15384615384615385,
+              "totalFees": 560.6600805089876
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.07387803844184128,
+              "netPnl": -738.7803844184127,
+              "drawdown": 0.07419976689158102,
+              "closedTrades": 50,
+              "winRate": 0.22,
+              "totalFees": 713.399070776263
+            },
+            "filtered": {
+              "returnPct": -0.021490842599391543,
+              "netPnl": -214.90842599391544,
+              "drawdown": 0.02185797356653693,
+              "closedTrades": 17,
+              "winRate": 0.35294117647058826,
+              "totalFees": 251.38577678449
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "XRP-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1015,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.3688957632612363,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 0.9603,
+              "ma20": 0.9522600000000001
+            },
+            "rsi": 50.61253040528581,
+            "previousRsi": 47.848879941221256
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.10984505698178455,
+              "netPnl": -1098.4505698178455,
+              "drawdown": 0.12284237633148587,
+              "closedTrades": 50,
+              "winRate": 0.26,
+              "totalFees": 690.0239557282994
+            },
+            "filtered": {
+              "returnPct": -0.06382578644254809,
+              "netPnl": -638.2578644254809,
+              "drawdown": 0.08121696106730028,
+              "closedTrades": 33,
+              "winRate": 0.24242424242424243,
+              "totalFees": 467.0322147647745
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.05112995480134523,
+              "netPnl": -511.2995480134523,
+              "drawdown": 0.05727371855943761,
+              "closedTrades": 24,
+              "winRate": 0.2916666666666667,
+              "totalFees": 334.11517890655955
+            },
+            "filtered": {
+              "returnPct": -0.02535632943357359,
+              "netPnl": -253.56329433573592,
+              "drawdown": 0.027524089238918702,
+              "closedTrades": 15,
+              "winRate": 0.4,
+              "totalFees": 212.97346370658065
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "ADA-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1015,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.7724154937847215,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 0.15166,
+              "ma20": 0.14967099999999997
+            },
+            "rsi": 50.878259466268695,
+            "previousRsi": 46.91787934167401
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.18452981327075285,
+              "netPnl": -1845.2981327075286,
+              "drawdown": 0.1869652010931124,
+              "closedTrades": 108,
+              "winRate": 0.2222222222222222,
+              "totalFees": 1453.085866019811
+            },
+            "filtered": {
+              "returnPct": -0.07567125538660094,
+              "netPnl": -756.7125538660093,
+              "drawdown": 0.07641494902823846,
+              "closedTrades": 39,
+              "winRate": 0.23076923076923078,
+              "totalFees": 555.7587033671764
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.052200541435925514,
+              "netPnl": -522.0054143592552,
+              "drawdown": 0.05404720643819589,
+              "closedTrades": 50,
+              "winRate": 0.34,
+              "totalFees": 722.470820138324
+            },
+            "filtered": {
+              "returnPct": -0.02706849672174103,
+              "netPnl": -270.6849672174103,
+              "drawdown": 0.028964128271723396,
+              "closedTrades": 22,
+              "winRate": 0.36363636363636365,
+              "totalFees": 325.39457628984104
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "DOGE-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1015,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": true,
+            "matches": [
+              "ma20-reclaim"
+            ],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.32433012452657156,
+            "reason": "Completed hourly candle matches an explicit entry rule.",
+            "levels": {
+              "closingHigh20": 0.05948,
+              "ma20": 0.059017999999999994
+            },
+            "rsi": 54.344962354046224,
+            "previousRsi": 49.91894160588404
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.12717916131973434,
+              "netPnl": -1271.7916131973434,
+              "drawdown": 0.13216938262679287,
+              "closedTrades": 46,
+              "winRate": 0.21739130434782608,
+              "totalFees": 635.8231491967623
+            },
+            "filtered": {
+              "returnPct": -0.07259515371593771,
+              "netPnl": -725.951537159377,
+              "drawdown": 0.0739763470867003,
+              "closedTrades": 23,
+              "winRate": 0.17391304347826086,
+              "totalFees": 327.97668654645184
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.031913056798539036,
+              "netPnl": -319.13056798539037,
+              "drawdown": 0.04480297123121854,
+              "closedTrades": 21,
+              "winRate": 0.3333333333333333,
+              "totalFees": 294.3202531901484
+            },
+            "filtered": {
+              "returnPct": -0.00859566351726644,
+              "netPnl": -85.95663517266439,
+              "drawdown": 0.02304548458686242,
+              "closedTrades": 11,
+              "winRate": 0.36363636363636365,
+              "totalFees": 160.36782375599034
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "LINK-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1015,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": true,
+            "matches": [
+              "oversold-bounce"
+            ],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.41378664528310727,
+            "reason": "Completed hourly candle matches an explicit entry rule.",
+            "levels": {
+              "closingHigh20": 9.34,
+              "ma20": 9.091249999999999
+            },
+            "rsi": 38.53055855116232,
+            "previousRsi": 29.163096622788572
+          },
+          "status": "promising-shadow",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.06400290266349257,
+              "netPnl": -640.0290266349257,
+              "drawdown": 0.0663162828985498,
+              "closedTrades": 45,
+              "winRate": 0.2,
+              "totalFees": 649.8921182547266
+            },
+            "filtered": {
+              "returnPct": -0.01749884303126819,
+              "netPnl": -174.98843031268188,
+              "drawdown": 0.021752590708941883,
+              "closedTrades": 21,
+              "winRate": 0.23809523809523808,
+              "totalFees": 312.7768436879758
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.019874897159858847,
+              "netPnl": -198.74897159858847,
+              "drawdown": 0.02281141293820251,
+              "closedTrades": 20,
+              "winRate": 0.25,
+              "totalFees": 297.3032179973655
+            },
+            "filtered": {
+              "returnPct": 0.008422550892928666,
+              "netPnl": 84.22550892928666,
+              "drawdown": 0.007378853851174391,
+              "closedTrades": 8,
+              "winRate": 0.625,
+              "totalFees": 120.86672160529504
+            }
+          },
+          "reason": "Fixed filter improved training and later holdout net returns with no higher drawdown; still requires forward paper evidence.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        },
+        "AVAX-USD": {
+          "version": 1,
+          "mode": "shadow",
+          "timeframe": "1h",
+          "asOf": 1796187600,
+          "candles": 1015,
+          "confirmation": {
+            "version": 1,
+            "timeframe": "1h",
+            "asOf": 1796187600,
+            "mode": "observe",
+            "confirmed": false,
+            "matches": [],
+            "context": [],
+            "status": "evaluated",
+            "volumeRatio": 0.4586333101843238,
+            "reason": "No completed-candle entry confirmation; context alone is insufficient.",
+            "levels": {
+              "closingHigh20": 6.654,
+              "ma20": 6.5618
+            },
+            "rsi": 43.390402247110266,
+            "previousRsi": 40.25688822510587
+          },
+          "status": "no-demonstrated-edge",
+          "recommendation": "Observe only; keep the current entry rules.",
+          "warning": "Hourly candle replay is an approximation of five-minute quote execution, not a forecast. No NYSE opening-range rule is applied to 24/7 crypto.",
+          "training": {
+            "baseline": {
+              "returnPct": -0.19300095921986996,
+              "netPnl": -1930.0095921986995,
+              "drawdown": 0.1933474665434427,
+              "closedTrades": 111,
+              "winRate": 0.26126126126126126,
+              "totalFees": 1466.7454684215695
+            },
+            "filtered": {
+              "returnPct": -0.0540091191507352,
+              "netPnl": -540.091191507352,
+              "drawdown": 0.0540091191507352,
+              "closedTrades": 30,
+              "winRate": 0.23333333333333334,
+              "totalFees": 435.57626273202914
+            }
+          },
+          "holdout": {
+            "start": 1795089600,
+            "end": 1796187600,
+            "baseline": {
+              "returnPct": -0.07488058908657258,
+              "netPnl": -748.8058908657258,
+              "drawdown": 0.07556323718041486,
+              "closedTrades": 50,
+              "winRate": 0.2,
+              "totalFees": 714.4155631439518
+            },
+            "filtered": {
+              "returnPct": -0.010764063243932104,
+              "netPnl": -107.64063243932105,
+              "drawdown": 0.018714577914845744,
+              "closedTrades": 19,
+              "winRate": 0.42105263157894735,
+              "totalFees": 278.71290428373624
+            }
+          },
+          "reason": "The fixed pattern filter did not improve both training and holdout with positive holdout profit and no higher drawdown.",
+          "assumptions": {
+            "execution": "next hourly open, adverse slippage; stop first if ambiguous",
+            "costs": "existing account fee, rebate and slippage configuration",
+            "risk": "identical risk caps and targets in both arms"
+          },
+          "splitTime": 1795089600
+        }
+      },
+      "tradeModel": {
+        "status": "collecting-data",
+        "mode": "shadow",
+        "label": "Positive realized paper P&L after gross fees and credited rebates",
+        "eligibleClosedTrades": 5,
+        "minimumRequired": 100,
+        "reason": "Need more closed trades with frozen entry-time features."
+      },
+      "proposals": [
+        {
+          "product": "BTC-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 0,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "ETH-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 0,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "SOL-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 1,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "XRP-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 2,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "ADA-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 1,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "DOGE-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 0,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "LINK-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 0,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        },
+        {
+          "product": "AVAX-USD",
+          "status": "insufficient-executed-evidence",
+          "eligibleClosedTrades": 1,
+          "reason": "Need complete daily execution sampling coverage, a fresh heartbeat, 100 eligible completed trades overall and 30 for this market, including at least five wins and five losses. Parameters retained."
+        }
+      ],
+      "notes": [
+        "Reviewing evidence does not place/close trades or alter existing positions.",
+        "Risk caps stay fixed. Insufficient evidence retains parameters.",
+        "Market-label shadow ML and executed-trade-outcome ML are distinct models.",
+        "Historical validation does not guarantee future profit."
+      ]
+    },
     {
       "version": 1,
       "reviewDate": "2026-11-28",
