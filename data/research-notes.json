@@ -676,6 +676,36 @@
       "adoptionEvidence": [],
       "nextIdea": "Evaluate new entry-frozen forward outcomes, net expectancy, target/time exits, drawdown and no-rebate stress. Retain risk and promotion guards; prioritize reliable observation coverage.",
       "historyScope": "24 public candle series refreshed; completed hourly candles through 2026-12-02 06:00 UTC."
+    },
+    {
+      "at": "2026-12-02T12:10:12.448Z",
+      "scope": "public-demo-only",
+      "tradesReviewed": 5,
+      "losses": 5,
+      "performance": {
+        "closed": 5,
+        "wins": 0,
+        "losses": 5,
+        "netAfterCosts": -456.8981876110104,
+        "meanWin": null,
+        "meanLoss": -91.37963752220209,
+        "expectancy": -91.37963752220209
+      },
+      "findings": [
+        "Costs were $141.88 (31% of the net loss); each trade needs ~0.70% to break even.",
+        "Before costs, entries still lost $315.02: entry timing had no edge.",
+        "4/5 trades ended on the time exit before target or stop.",
+        "Target touched on 0/5 trades; average best move after entry 0.87% vs average target 5.14%.",
+        "Outcome model collecting-data: 5/100 entry-frozen closes; trend not-validated.",
+        "No new rule adoption; existing rules retained for forward observation.",
+        "Earlier execution gaps and overlapping fit windows limit inference; no reconstructed fills or invented labels. No new main-account closes since the previous committed state.",
+        "Saved fee tiers and modeled rebates are not live fee verification. The completed daily review and promotion guards were retained."
+      ],
+      "changes": [],
+      "adopted": [],
+      "adoptionEvidence": [],
+      "nextIdea": "Assess the next new entry-frozen outcomes by net expectancy, wins/losses, time/stop exits and no-rebate stress. Restore sampling coverage before stronger strategy claims.",
+      "historyScope": "24 public series refreshed; completed hourly bars through 2026-12-02 11:00 UTC. Hourly lab uses the latest stored trader market snapshot."
     }
   ]
 }
